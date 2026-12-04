@@ -1,0 +1,774 @@
+{
+  "id": "pec3",
+  "titulo": "PEC3 - Texto bien unido, jamás será vencido",
+  "descripcion": "Conectores, aposición, puntuación, tipos de letra y mayúsculas.",
+  "modulos": [
+    {
+      "id": "PID_00274804",
+      "titulo": "Técnicas de producción de textos especializados (III). Léxico y aspectos de cohesión",
+      "archivo": "Modulos pec/PID_00274804 (2).pdf"
+    },
+    {
+      "id": "PID_00274802",
+      "titulo": "Técnicas de producción de textos especializados (IV). Puntuación y aspectos formales",
+      "archivo": "Modulos pec/PID_00274802.pdf"
+    }
+  ],
+  "temas": [
+    "Aposición",
+    "Conectores",
+    "Mayúsculas y minúsculas",
+    "Puntuación",
+    "Tipos de letra: redonda y cursiva"
+  ],
+  "preguntas": [
+    {
+      "id": "pec3-i1-01",
+      "tipo": "huecos",
+      "tema": "Puntuación",
+      "enunciado": "Los siguientes fragmentos presentan algún error de puntuación. Selecciona el error que encuentres para cada uno de ellos.",
+      "items": [
+        {
+          "texto": "Los autores de los libros en papel más vendidos de las últimas décadas en España, son también los preferidos para la lectura en pantalla: Ken Follett, E. L. James, Donna Leon, etc.",
+          "huecos": [
+            {
+              "etiqueta": "La oración presenta un problema de",
+              "opciones": [
+                "Uso de coma entre sujeto y verbo",
+                "Conector mal puntuado",
+                "Enumeración mal puntuada"
+              ],
+              "respuestas": [
+                "Uso de coma entre sujeto y verbo"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "No obstante la producción de datos ya supera la capacidad de las tecnologías de procesamiento.",
+          "huecos": [
+            {
+              "etiqueta": "La oración presenta un problema de",
+              "opciones": [
+                "Uso de coma entre sujeto y verbo",
+                "Conector mal puntuado",
+                "Enumeración mal puntuada"
+              ],
+              "respuestas": [
+                "Conector mal puntuado"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "En el sistema de programación Mob, el conductor es el encargado de usar el teclado y el ratón; el navegador escucha, analiza y decide qué hacer; y el resto observa, aporta, revisa y emite opiniones.",
+          "huecos": [
+            {
+              "etiqueta": "La oración presenta un problema de",
+              "opciones": [
+                "Uso de coma entre sujeto y verbo",
+                "Conector mal puntuado",
+                "Enumeración mal puntuada"
+              ],
+              "respuestas": [
+                "Enumeración mal puntuada"
+              ]
+            }
+          ]
+        }
+      ],
+      "explicacion": "Es incorrecto escribir coma entre sujeto y verbo. Se pone coma detrás de enlaces o adverbios como esto es, es decir, en primer lugar, por un lado, además, con todo, sin embargo, no obstante, naturalmente, en efecto, efectivamente, es más, eso sí. Si la enumeración es compleja y contiene comas, sus elementos se separan por punto y coma, pero los dos últimos se separan con coma si sigue la conjunción «y». Correcciones: «…en España son también…»; «No obstante, la producción…»; «…decide qué hacer, y el resto observa…».",
+      "intento": 1,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec3-i1-02",
+      "tipo": "huecos",
+      "tema": "Conectores",
+      "enunciado": "Escoge el conector adecuado para enlazar las parejas de oraciones siguientes. Piensa primero en la relación lógica (consecuencia, causalidad, adición, contraste, ejemplificación…) y después elige el conector que la exprese y se adapte a la estructura y la puntuación.",
+      "items": [
+        {
+          "texto": "1. Es innegable que el componente emocional siempre ha estado presente en el procesamiento que hace el ciudadano de los diferentes mensajes mediáticos, ya sean informativos o de ficción, ____ lo novedoso es que hoy en día, en plataformas como Twitter, la conversación colectiva en torno a determinados eventos de carácter político o social es una amalgama de información, opinión, interpretación y emociones, repetidas y amplificadas por la propia red.",
+          "huecos": [
+            {
+              "respuestas": [
+                "pero"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "2. El interés por la producción ecológica no ha dejado de crecer en los últimos años y esta tendencia de mercado ha sido rápidamente incorporada por la cadena agroalimentaria, ____ resulta difícil encontrar un supermercado o una gran superficie que no incorpore la producción ecológica en su oferta.",
+          "huecos": [
+            {
+              "respuestas": [
+                "por lo que",
+                "de modo que",
+                "de manera que"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "3. Los valores que sustentan el modelo de software libre parten de una concepción ética del software y de su ciclo de vida, y llevan asociadas ideas que fomentan la libertad individual, el progreso científico, la solidaridad y la cooperación. ____, el software libre se ha presentado como una alternativa de gran interés para los países en desarrollo, ya que permite un acceso más directo y fluido a las herramientas informáticas.",
+          "huecos": [
+            {
+              "respuestas": [
+                "por eso",
+                "por ello",
+                "por esta razón",
+                "por este motivo",
+                "por tanto",
+                "por lo tanto"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "4. Las mentiras adoptan hoy en día muchas formas: pueden ser fraudes, seudociencia, clickbaits o teorías de la conspiración; pueden estar en manos de (ro)bots o de personas con nombre y apellido. Se trata, en todos los casos, de un fenómeno similar: las fake news o \"desinformación\". El primer concepto es de creación reciente, ____ la desinformación siempre ha existido y los mecanismos que favorecen su difusión son consustanciales a la naturaleza humana.",
+          "huecos": [
+            {
+              "respuestas": [
+                "aunque"
+              ]
+            }
+          ]
+        }
+      ],
+      "explicacion": "1: pero (contraste). 2: por lo que (consecuencia). 3: Por eso, (consecuencia, tras punto, con coma). 4: aunque (concesión; «pero» no se aceptó).",
+      "intento": 1,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec3-i1-03",
+      "tipo": "huecos",
+      "tema": "Conectores",
+      "enunciado": "Escoge el conector adecuado para enlazar las parejas de oraciones siguientes (relación lógica, estructura y puntuación).",
+      "items": [
+        {
+          "texto": "1. Según el correo que hemos recibido todos los empleados de mi empresa es obligatorio completar el curso antes del 30 de este mes. ____ el tiempo de dedicación aproximado que se calcula para completarlo es de unas ocho horas, al menos dos días de estudio y hoy es día 25, puede ser necesario ampliar el plazo.",
+          "huecos": [
+            {
+              "respuestas": [
+                "dado que",
+                "ya que",
+                "puesto que",
+                "como"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "2. El proyecto diseñará un gestor de contenidos para la escuela de danza MOMA, dado que es primordial para el centro contar con un espacio en el que almacenar y compartir material audiovisual. ____ el precio de contratar servidores donde alojarlo había desanimado a la escuela hasta ahora, finalmente, la posibilidad de usar un canal gratuito, como Youtube, ha permitido abaratar costes sustancialmente.",
+          "huecos": [
+            {
+              "respuestas": [
+                "aunque",
+                "si bien",
+                "a pesar de que"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "3. En el modelo de negocio que en ocasiones se ha llamado Googlenomics consiste en ofrecer sus servicios a los consumidores de forma gratuita. Sin embargo, ese coste cero es solo aparente, ____ los consumidores proporcionan a cambio toda la información personal que la empresa puede extraer (qué buscan, desde qué dispositivo, a qué horas, qué páginas visitan y por dónde se mueven).",
+          "huecos": [
+            {
+              "respuestas": [
+                "ya que",
+                "dado que",
+                "puesto que"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "4. Para la mayoría es habitual tener un ordenador, un teléfono o una televisión conectados a Internet, ____ en muy pocos años también lo estarán nuestra nevera, el coche, los servicios de calefacción de la casa e incluso la ropa que llevemos puesta. El internet de las cosas ya es una realidad.",
+          "huecos": [
+            {
+              "respuestas": [
+                "pero"
+              ]
+            }
+          ]
+        }
+      ],
+      "explicacion": "1: Dado que (causa, al inicio de oración). 2: Aunque (concesión). 3: ya que (causa). 4: pero (contraste).",
+      "intento": 1,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec3-i1-04",
+      "tipo": "abierta",
+      "tema": "Aposición",
+      "enunciado": "Convierte una de las oraciones siguientes en una aposición de la otra, de manera que se integren en una sola oración más concisa y sin repeticiones. Recuerda que la aposición ha de ir entre comas.\nA. La autoestima es un ente psíquico que se articula en torno a los diversos componentes de la personalidad.\nB. El trabajo sobre la autoestima es una parte fundamental de las terapias que buscan superar una adicción.",
+      "respuesta_modelo": "El trabajo sobre la autoestima, un ente psíquico que se articula en torno a los diversos componentes de la personalidad, es una parte fundamental de las terapias que buscan superar una adicción.",
+      "explicacion": "La oración A pasa a ser una aposición explicativa (entre comas) del sustantivo «autoestima» dentro de la oración B, eliminando la repetición.",
+      "intento": 1,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec3-i1-05",
+      "tipo": "unica",
+      "tema": "Puntuación",
+      "enunciado": "El siguiente fragmento tiene algún problema de puntuación. ¿Cómo lo corregirías?",
+      "texto": "La manera en que leemos ha evolucionado mucho hasta llegar a la lectura en soporte electrónico desde los lejanos rollos de papiro –el material en el que se leía en tiempos de Alejandro Magno.",
+      "opciones": [
+        "La manera en que leemos ha evolucionado mucho hasta llegar a la lectura en soporte electrónico desde los lejanos rollos de papiro –el material en el que se leía en tiempos de Alejandro Magno–.",
+        "La manera en que leemos ha evolucionado mucho hasta llegar a la lectura en soporte electrónico desde los lejanos rollos de papiro (el material en el que se leía en tiempos de Alejandro Magno.)",
+        "La manera en que leemos, ha evolucionado mucho hasta llegar a la lectura en soporte electrónico desde los lejanos rollos de papiro –el material en el que se leía en tiempos de Alejandro Magno.",
+        "La manera en que leemos ha evolucionado mucho, hasta llegar a la lectura en soporte electrónico desde los lejanos rollos de papiro –el material en el que se leía en tiempos de Alejandro Magno.",
+        "La manera en que leemos ha evolucionado mucho hasta llegar a la lectura en soporte electrónico –desde los lejanos rollos de papiro –el material en el que se leía en tiempos de Alejandro Magno."
+      ],
+      "correcta": 0,
+      "explicacion": "Las rayas de inciso se abren y se cierran siempre, incluso al final de la oración (raya de cierre + punto: «Magno–.»). El punto va fuera del paréntesis y no hay coma entre sujeto y verbo.",
+      "intento": 1,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec3-i1-06",
+      "tipo": "unica",
+      "tema": "Puntuación",
+      "enunciado": "El siguiente fragmento tiene algunos problemas de puntuación. ¿Cómo lo corregirías?",
+      "texto": "Varios factores propiciarán la extensión de la tarifa plana de lectura: en este momento, los lectores consideran abusivo el precio de los libros digitales, cada vez es más frecuente tener acceso a la red desde diversos dispositivos, incluido el libro electrónico, el pirateo de libros es ya un problema para el negocio, a pesar de que la calidad de los libros pirateados deja bastante que desear y los lectores están, en suma, dispuestos a pagar una cuota razonable si de ese modo pueden leer todo lo que quieran.",
+      "opciones": [
+        "Varios factores propiciarán la extensión de la tarifa plana de lectura: en este momento, los lectores consideran abusivo el precio de los libros digitales; cada vez es más frecuente tener acceso a la red desde diversos dispositivos, incluido el libro electrónico; el pirateo de libros es ya un problema para el negocio, a pesar de que la calidad de los libros pirateados deja bastante que desear, y los lectores están, en suma, dispuestos a pagar una cuota razonable si de ese modo pueden leer todo lo que quieran.",
+        "Varios factores propiciarán la extensión de la tarifa plana de lectura. En este momento, los lectores consideran abusivo el precio de los libros digitales; cada vez es más frecuente tener acceso a la red desde diversos dispositivos, incluido el libro electrónico; el pirateo de libros es ya un problema para el negocio, a pesar de que la calidad de los libros pirateados deja bastante que desear, y los lectores están, en suma, dispuestos a pagar una cuota razonable si de ese modo pueden leer todo lo que quieran.",
+        "Varios factores propiciarán la extensión de la tarifa plana de lectura en este momento: los lectores consideran abusivo el precio de los libros digitales, cada vez es más frecuente tener acceso a la red desde diversos dispositivos, incluido el libro electrónico, el pirateo de libros es ya un problema para el negocio, a pesar de que la calidad de los libros pirateados deja bastante que desear y los lectores están, en suma, dispuestos a pagar una cuota razonable si de ese modo pueden leer todo lo que quieran.",
+        "Varios factores propiciarán la extensión de la tarifa plana de lectura: en este momento, los lectores consideran abusivo el precio de los libros digitales; cada vez es más frecuente tener acceso a la red desde diversos dispositivos, incluido el libro electrónico; el pirateo de libros es ya un problema para el negocio, a pesar de que la calidad de los libros pirateados deja bastante que desear; y los lectores están, en suma, dispuestos a pagar una cuota razonable si de ese modo pueden leer todo lo que quieran.",
+        "Varios factores propiciarán la extensión de la tarifa plana de lectura: en este momento, los lectores consideran abusivo el precio de los libros digitales. Cada vez es más frecuente tener acceso a la red desde diversos dispositivos, incluido el libro electrónico. El pirateo de libros es ya un problema para el negocio, a pesar de que la calidad de los libros pirateados deja bastante que desear. Y los lectores están, en suma, dispuestos a pagar una cuota razonable si de ese modo pueden leer todo lo que quieran."
+      ],
+      "correcta": 3,
+      "explicacion": "Según la corrección de Moodle, la respuesta correcta separa todos los elementos de la enumeración compleja con punto y coma, también el último ante «y» («…deja bastante que desear; y los lectores…»). Ojo: en la pregunta 1 de esta misma PEC el feedback indica que los dos últimos elementos se separan con coma si sigue «y»; aquí se dio por correcta la versión con punto y coma.",
+      "intento": 1,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec3-i1-07",
+      "tipo": "huecos",
+      "tema": "Tipos de letra: redonda y cursiva",
+      "enunciado": "Elige \"redonda\" o \"cursiva\" según si las palabras destacadas deberían ir en letra redonda o cursiva.",
+      "texto": "La inteligencia artificial impulsa los beneficios y la innovación en la industria. El estudio de **Accenture How AI boosts industry profits and innovation** señala que la **IA** podría doblar las tasas de crecimiento económico anual para 2035. Con la incorporación de la inteligencia artificial al trabajo, se dibuja una nueva relación entre las personas y las máquinas en la que las personas tendrán el control y la tecnología se adaptará a ellas.\nAhora mismo, el uso principal del **machine learning** es resolver problemas gestionando grandes cantidades de datos, facilitar la visualización, ayudar a las personas a tomar decisiones, etc. Así lo explica el analista de **Accenture**, Narendra Mulani, que toma como ejemplo la industria de la venta al por menor y afirma: \"**Los datos sirven para saber a dónde están yendo tus clientes, cómo son y qué están buscando; utilizando la IA, puedes saber las respuestas**\".\nEn otras palabras, no se utiliza solo para reducir costes, sino para transformarse e innovar, ya que, con la **nube**, se es más flexible y es posible probar y jugar con la tecnología, lo cual es **clave** para la transformación digital.",
+      "items": [
+        {
+          "texto": "1. Accenture",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "redonda"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "2. How AI boosts industry profits and innovation",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "cursiva"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "3. IA",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "redonda"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "4. machine learning",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "cursiva"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "5. \"Los datos sirven para saber a dónde están yendo tus clientes…\" (cita entre comillas)",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "redonda"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "6. nube",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "redonda"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "7. clave",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "redonda"
+              ]
+            }
+          ]
+        }
+      ],
+      "explicacion": "Nombres de empresas (Accenture) y siglas (IA) van en redonda. Los títulos de obras/estudios y los extranjerismos crudos (machine learning) van en cursiva. Una cita entre comillas no lleva además cursiva. Palabras españolas usadas en sentido figurado («nube», «clave») van en redonda.",
+      "intento": 1,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec3-i1-08",
+      "tipo": "huecos",
+      "tema": "Mayúsculas y minúsculas",
+      "enunciado": "Decide, en cada uno de los siguientes fragmentos, si las palabras de los huecos deben ir con mayúscula inicial o con minúscula.",
+      "items": [
+        {
+          "texto": "1. Un equipo ____ (estadounidense / Estadounidense) de investigadores se encuentra inmerso en el desarrollo de un nuevo tratamiento contra el ____ (cáncer / Cáncer). La clave es convertir las células cancerosas en la principal arma contra los tumores.",
+          "huecos": [
+            {
+              "respuestas": [
+                "estadounidense"
+              ]
+            },
+            {
+              "respuestas": [
+                "cáncer"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "2. A medida que las empresas se posicionan en qué política seguir sobre el \"retorno a la oficina\" (rendirse al nuevo modelo o apostar por el trabajo remoto/híbrido), está apareciendo una nueva y grave discrepancia entre empleados y gerentes, una que ____ (Microsoft / microsoft) ha bautizado como \"la paranoia de la productividad\", que definen como una situación en la que \"____ (Los / los) directivos temen que la pérdida de productividad se deba a que los empleados no trabajan, a pesar de que las horas trabajadas, el número de reuniones y otras métricas de actividad han aumentado\".",
+          "huecos": [
+            {
+              "respuestas": [
+                "Microsoft"
+              ]
+            },
+            {
+              "respuestas": [
+                "los"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "3. A finales de ____ (junio / Junio) de 2021, los grupos de investigación que se encargan del análisis de los datos recogidos por los interferómetros ____ (LIGO / Ligo / ligo) (Laser Interferometer Gravitational-Wave Observatory), en Estados Unidos, y Virgo, en Italia, aseguraron tener razones muy sólidas para sospechar que sus experimentos habían identificado las ondas gravitacionales producidas por la fusión de dos sistemas binarios constituidos por un agujero negro y una estrella de neutrones; ____ (este / Este) es el tipo de cataclismos cósmicos que actualmente podemos identificar a través de las perturbaciones que introducen en el tejido del espacio-tiempo.",
+          "huecos": [
+            {
+              "respuestas": [
+                "junio"
+              ]
+            },
+            {
+              "respuestas": [
+                "LIGO"
+              ]
+            },
+            {
+              "respuestas": [
+                "este"
+              ]
+            }
+          ]
+        }
+      ],
+      "distingue_mayusculas": true,
+      "explicacion": "1: Los gentilicios y nombres de lenguas van en minúscula en español; «cáncer» como enfermedad va en minúscula (Cáncer con mayúscula solo como constelación). 2: Nombres propios (Microsoft) con mayúscula; una cita integrada sintácticamente en la oración (no tras punto) empieza con minúscula. 3: Meses, días y estaciones en minúscula; las siglas en redonda y mayúscula; tras punto y coma, minúscula.",
+      "intento": 1,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec3-i1-09",
+      "tipo": "unica",
+      "tema": "Puntuación",
+      "enunciado": "El siguiente fragmento tiene algún problema de puntuación. ¿Cómo lo corregirías?",
+      "texto": "Todos los pronósticos apuntan a que la lectura en pantalla es la tendencia del futuro. Sin embargo ahora solo supone un 23 % de la facturación del sector.",
+      "opciones": [
+        "Todos los pronósticos apuntan a que la lectura en pantalla es la tendencia del futuro; sin embargo, ahora solo supone un 23 % de la facturación del sector.",
+        "Todos los pronósticos apuntan a que: la lectura en pantalla es la tendencia del futuro. Sin embargo ahora solo supone un 23 % de la facturación del sector.",
+        "Todos los pronósticos apuntan a que la lectura en pantalla es la tendencia del futuro. Sin embargo ahora, solo, supone un 23 % de la facturación del sector.",
+        "Todos los pronósticos apuntan a que la lectura en pantalla es la tendencia del futuro. Sin embargo, ahora solo supone un 23 % de la facturación del sector.",
+        "Todos los pronósticos apuntan a que la lectura en pantalla es la tendencia del futuro; sin embargo ahora, solo supone un 23 % de la facturación del sector."
+      ],
+      "correcta": 3,
+      "explicacion": "Solo falta la coma tras el conector «Sin embargo». La opción con punto y coma también cambia la puntuación original, pero la corrección dio por buena la mínima: «Sin embargo, ahora solo…».",
+      "intento": 1,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec3-i2-01",
+      "tipo": "huecos",
+      "tema": "Puntuación",
+      "enunciado": "Indica en cada hueco si ha de ir un punto o una coma.",
+      "plantilla": "José Luis Salmerón{0} un investigador español que participa en este proyecto{1} comenta que uno de los beneficios más inmediatos será que{2} al poder recabar más datos a través de internet para determinar la patología del paciente y su gravedad{3} antes incluso de que acuda a la consulta del médico{4} será mucho más rápido derivar a los enfermos al especialista adecuado{5} Para garantizar la veracidad y seguridad de los datos{6} se baraja la posibilidad de implementar un sistema de blockchain{7} como el que utiliza el mercado de criptomonedas.",
+      "huecos": [
+        {
+          "opciones": [
+            "coma",
+            "punto"
+          ],
+          "respuestas": [
+            "coma"
+          ]
+        },
+        {
+          "opciones": [
+            "coma",
+            "punto"
+          ],
+          "respuestas": [
+            "coma"
+          ]
+        },
+        {
+          "opciones": [
+            "coma",
+            "punto"
+          ],
+          "respuestas": [
+            "coma"
+          ]
+        },
+        {
+          "opciones": [
+            "coma",
+            "punto"
+          ],
+          "respuestas": [
+            "coma"
+          ]
+        },
+        {
+          "opciones": [
+            "coma",
+            "punto"
+          ],
+          "respuestas": [
+            "coma"
+          ]
+        },
+        {
+          "opciones": [
+            "coma",
+            "punto"
+          ],
+          "respuestas": [
+            "punto"
+          ]
+        },
+        {
+          "opciones": [
+            "coma",
+            "punto"
+          ],
+          "respuestas": [
+            "coma"
+          ]
+        },
+        {
+          "opciones": [
+            "coma",
+            "punto"
+          ],
+          "respuestas": [
+            "coma"
+          ]
+        }
+      ],
+      "explicacion": "Texto correcto: «José Luis Salmerón, un investigador español que participa en este proyecto, comenta que uno de los beneficios más inmediatos será que, al poder recabar más datos a través de internet para determinar la patología del paciente y su gravedad, antes incluso de que acuda a la consulta del médico, será mucho más rápido derivar a los enfermos al especialista adecuado. Para garantizar la veracidad y seguridad de los datos, se baraja la posibilidad de implementar un sistema de blockchain, como el que utiliza el mercado de criptomonedas.» Aposiciones e incisos entre comas; coma tras un complemento antepuesto largo; punto al cerrar la idea.",
+      "intento": 2,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec3-i2-04",
+      "tipo": "abierta",
+      "tema": "Aposición",
+      "enunciado": "Convierte la segunda oración del fragmento siguiente en una aposición explicativa o un inciso de la otra para conseguir un estilo más integrado. Incluye y escribe correctamente toda la información de las dos oraciones.\nAlberto Jordá cuenta que Barcelona es un referente internacional en la creación de juegos de móvil, junto a otras ciudades europeas como Londres, Berlín, París y Helsinki.\nAlberto Jordá es el comisario de la exposición en el Palau Robert de Barcelona.",
+      "respuesta_modelo": "Alberto Jordá, comisario de la exposición en el Palau Robert de Barcelona, cuenta que Barcelona es un referente internacional en la creación de juegos de móvil, junto a otras ciudades europeas como Londres, Berlín, París y Helsinki.",
+      "explicacion": "Mecanismo de reducción sintáctica: la segunda oración se convierte en aposición explicativa entre comas junto al sujeto.",
+      "intento": 2,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec3-i2-05",
+      "tipo": "unica",
+      "tema": "Puntuación",
+      "enunciado": "El siguiente fragmento tiene algunos problemas de puntuación. ¿Cómo lo corregirías?",
+      "contexto": "Correo electrónico de una empresa a sus trabajadores",
+      "texto": "Buenos días equipo,\nNos complace informaros de que, John Andersen hoy se incorpora a la filial de InnovaTV en Ecuador, dentro del departamento comercial.\nEstamos seguros de que John aportará un gran valor a la empresa, en la que tendrá la oportunidad de continuar desarrollándose profesionalmente así que le damos la bienvenida a bordo y le deseamos los mejores éxitos!",
+      "opciones": [
+        "Buenos días, equipo.\nNos complace informaros de que John Andersen hoy se incorpora a la filial de InnovaTV en Ecuador, dentro del departamento comercial.\nEstamos seguros de que John aportará un gran valor a la empresa en la que tendrá la oportunidad de continuar desarrollándose profesionalmente así que le damos la bienvenida a bordo y le deseamos los mejores éxitos!",
+        "Buenos días, equipo:\nNos complace informaros de que John Andersen hoy se incorpora a la filial de InnovaTV en Ecuador, dentro del departamento comercial.\nEstamos seguros de que John aportará un gran valor a la empresa, en la que tendrá la oportunidad de continuar desarrollándose profesionalmente, así que le damos la bienvenida a bordo y ¡le deseamos los mejores éxitos!",
+        "Buenos días, equipo:\nNos complace informaros de que, John Andersen hoy se incorpora a la filial de InnovaTV en Ecuador, dentro del departamento comercial.\nEstamos seguros de que John aportará un gran valor a la empresa, en la que tendrá la oportunidad de continuar desarrollándose profesionalmente así que le damos la bienvenida a bordo y ¡le deseamos los mejores éxitos!",
+        "Buenos días equipo:\nNos complace informaros de que: John Andersen hoy se incorpora a la filial de InnovaTV en Ecuador, dentro del departamento comercial.\nEstamos seguros de que John aportará un gran valor a la empresa, en la que tendrá la oportunidad de continuar desarrollándose profesionalmente, así que le damos la bienvenida a bordo y le deseamos los mejores éxitos!"
+      ],
+      "correcta": 1,
+      "explicacion": "Cuatro problemas: 1) El vocativo tras gracias, hola o buenos días va entre comas; en encabezamientos de correo la segunda coma se sustituye por dos puntos: «Buenos días, equipo:». 2) Coma criminal: entre sujeto y verbo o entre verbo y sus complementos fuertes (CD, CI, C. de régimen) no va coma: «informaros de que John Andersen…». 3) Los incisos van entre comas y antes de «así que» va coma: «…a la empresa, en la que…profesionalmente, así que…». 4) Los signos de exclamación e interrogación son dobles: «¡le deseamos los mejores éxitos!».",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec3-i2-07",
+      "tipo": "huecos",
+      "tema": "Tipos de letra: redonda y cursiva",
+      "enunciado": "Elige \"redonda\" o \"cursiva\" según si las palabras destacadas deberían ir en letra redonda o cursiva.",
+      "texto": "1. Uno de los principales aspectos que preocupan a los padres es la sobreexposición que sus hijos puedan llegar a hacer de sí mismos en medios sociales y **webs** como **Facebook**, **Instagram**, **Snapchat**, etc. Sobre este problema, el principal responsable del **INCIBE** (Instituto Nacional de Ciberseguridad) afirma: \"**Muchos adolescentes revelan información privada a través de este medio movidos por el deseo de gustar, que ellos traducen en reconocimiento social y, por tanto, en éxito**\". Y es que muchas veces, estas publicaciones muestran una realidad falsa de lo que el menor está viviendo, buscando una reacción positiva en quien lo está viendo, lo que los adolescentes llaman **postureo** (aparentar).\n2. Había una vez un cuento en el que **Romeo y Julieta** no mueren de amor, sino que se escapan a una isla desierta para vivir lejos de sus familias rivales. Otro en el que el hijo de Harry Potter, mago por herencia, encuentra la receta para resucitar al maestro Dumbledore y la batalla contra el maligno Lord Voldemort continúa por generaciones. Y uno más, en el que la civilización de los na'vi, triunfadora en el combate final del filme **Avatar**, arruina la calma del planeta **Pandora** y se trenza en una guerra civil impensada. Todas estas historias son reales… al menos en el mundo del **fanfiction**.",
+      "items": [
+        {
+          "texto": "1. webs",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "redonda"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "2. Facebook, Instagram y Snapchat",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "redonda"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "3. INCIBE",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "redonda"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "4. \"Muchos adolescentes revelan información privada…\" (cita)",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "redonda"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "5. postureo",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "redonda"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "6. Romeo y Julieta",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "redonda"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "7. Avatar",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "cursiva"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "8. Pandora",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "redonda"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "9. fanfiction",
+          "huecos": [
+            {
+              "opciones": [
+                "redonda",
+                "cursiva"
+              ],
+              "respuestas": [
+                "cursiva"
+              ]
+            }
+          ]
+        }
+      ],
+      "explicacion": "1) «webs» ya está incorporado al español: redonda. 2) Los nombres de empresas, entidades u organismos en otra lengua van en redonda. 3) Las siglas, aunque deriven de una expresión extranjera, van en redonda. 4) Las citas van entre comillas y en redonda (si es una oración, con mayúscula inicial). 5) Las palabras con intención metalingüística pueden ir en cursiva o en redonda entre comillas; el corrector dio «redonda» como respuesta esperada para «postureo». 6) Los nombres propios extranjeros van en redonda; aquí «Romeo y Julieta» se usan como nombres de personajes, no como título. 7) Los títulos de libros, películas, etc., van en cursiva (Avatar). 8) Nombre propio de lugar (imaginario): redonda. 9) El anglicismo «fanfiction» va en cursiva.",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec3-i2-08",
+      "tipo": "huecos",
+      "tema": "Mayúsculas y minúsculas",
+      "enunciado": "Decide, en los siguientes fragmentos, si las letras o palabras de los huecos habrían de ir con mayúscula o minúscula.",
+      "items": [
+        {
+          "texto": "Según ____uis ____arcía, ____ (CFO / cfo) del ____anco de Sabadell, \"la nube es un habilitador imprescindible de la transformación del negocio. Y las compañías la eligen no solo por sus bajos costes, sino por las posibilidades que ofrece\".",
+          "huecos": [
+            {
+              "etiqueta": "L / l (Luis)",
+              "respuestas": [
+                "L"
+              ]
+            },
+            {
+              "etiqueta": "G / g (García)",
+              "respuestas": [
+                "G"
+              ]
+            },
+            {
+              "etiqueta": "CFO / cfo",
+              "respuestas": [
+                "CFO"
+              ]
+            },
+            {
+              "etiqueta": "B / b (Banco)",
+              "respuestas": [
+                "B"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "En ____ebrero de 2017, la ____omisión Federal del ____omercio publicó su lista sobre las quejas más comunes de los consumidores de Estados Unidos y, por cuarto año consecutivo, el robo de identidad encabezó esa lista: de 1,8 millones de denuncias presentadas en 2016, el 15 % fueron por robo de identidad y cerca del 25 % estaban relacionadas con el fraude fiscal.",
+          "huecos": [
+            {
+              "etiqueta": "F / f (febrero)",
+              "respuestas": [
+                "f"
+              ]
+            },
+            {
+              "etiqueta": "C / c (Comisión)",
+              "respuestas": [
+                "C"
+              ]
+            },
+            {
+              "etiqueta": "C / c (comercio)",
+              "respuestas": [
+                "c"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "Uno de los principales aspectos que preocupan a los padres es la sobreexposición que sus hijos puedan llegar a hacer de sí mismos en medios sociales como ____nstagram. Sobre este problema, el principal responsable del ____ (INCIBE / Incibe), Instituto Nacional de Ciberseguridad ____spañol, afirma: \"Muchos adolescentes revelan información privada a través de este medio movidos por el deseo de gustar, que ellos traducen en reconocimiento social y, por tanto, en éxito\".",
+          "huecos": [
+            {
+              "etiqueta": "I / i (Instagram)",
+              "respuestas": [
+                "I"
+              ]
+            },
+            {
+              "etiqueta": "INCIBE / Incibe",
+              "respuestas": [
+                "INCIBE"
+              ]
+            },
+            {
+              "etiqueta": "E / e (español)",
+              "respuestas": [
+                "e"
+              ]
+            }
+          ]
+        }
+      ],
+      "distingue_mayusculas": true,
+      "explicacion": "Nombres propios de persona y de entidades con mayúscula (Luis García, Banco de Sabadell, Instagram), siglas en mayúsculas (CFO, INCIBE), meses en minúscula (febrero) y gentilicios en minúscula (español). Ojo: en «Comisión Federal del comercio» el corrector dio por correcta la minúscula en «comercio».",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    }
+  ]
+}

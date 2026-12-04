@@ -1,0 +1,63 @@
+{
+  "asignatura": "Competencia comunicativa para profesionales de las TIC",
+  "version": 1,
+  "num_preguntas": 68,
+  "esquema": {
+    "unica": "opciones[] + correcta (índice 0-based)",
+    "multiple": "opciones[] + correctas[] (índices 0-based)",
+    "huecos": "huecos[] (con 'plantilla' y marcadores {n}) o items[] con sus huecos; cada hueco: respuestas[] válidas, opciones[] opcional (desplegable), etiqueta opcional. Comparar sin distinguir mayúsculas salvo distingue_mayusculas=true",
+    "abierta": "respuesta_modelo (autoevaluación)",
+    "texto": "**negrita** marca las palabras destacadas; \\n saltos de línea; '———\\nFragmento:' separa el fragmento a evaluar"
+  },
+  "pecs": [
+    {
+      "id": "pec1",
+      "titulo": "PEC1 - Dime cómo escribes y te diré quién eres",
+      "archivo": "pec1.json",
+      "num_preguntas": 36,
+      "temas": [
+        "Acentuación",
+        "Lenguaje no sexista",
+        "Normativa: conjugación verbal",
+        "Normativa: construcción",
+        "Normativa: extranjerismos",
+        "Normativa: gerundio",
+        "Normativa: infinitivo",
+        "Normativa: mayúsculas (Internet)",
+        "Normativa: queísmo y dequeísmo",
+        "Normativa: régimen verbal",
+        "Normativa: verbo haber impersonal",
+        "Orden de la oración",
+        "Ortografía: sobre todo, este, solo, sino",
+        "Precisión léxica: poder + infinitivo",
+        "Precisión léxica: verbos comodín",
+        "Propiedades textuales",
+        "Secuencias textuales y géneros",
+        "Tipología textual"
+      ]
+    },
+    {
+      "id": "pec2",
+      "titulo": "PEC2 - Divide y vencerás. Los párrafos y las técnicas de síntesis",
+      "archivo": "pec2.json",
+      "num_preguntas": 18,
+      "temas": [
+        "Conclusión y resumen",
+        "Distribución en párrafos"
+      ]
+    },
+    {
+      "id": "pec3",
+      "titulo": "PEC3 - Texto bien unido, jamás será vencido",
+      "archivo": "pec3.json",
+      "num_preguntas": 14,
+      "temas": [
+        "Aposición",
+        "Conectores",
+        "Mayúsculas y minúsculas",
+        "Puntuación",
+        "Tipos de letra: redonda y cursiva"
+      ]
+    }
+  ]
+}

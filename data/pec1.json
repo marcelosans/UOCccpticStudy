@@ -1,0 +1,1114 @@
+{
+  "id": "pec1",
+  "titulo": "PEC1 - Dime cómo escribes y te diré quién eres",
+  "descripcion": "Propiedades textuales (adecuación, coherencia, cohesión), secuencias textuales y géneros, y normativa.",
+  "modulos": [
+    {
+      "id": "PID_00274805",
+      "titulo": "Competencia comunicativa y producción de textos"
+    },
+    {
+      "id": "PID_00274803",
+      "titulo": "Técnicas de producción de textos especializados (I). Aspectos de adecuación",
+      "archivo": "Modulos pec/PID_00274803.pdf"
+    },
+    {
+      "id": "PID_00284330",
+      "titulo": "Normativa",
+      "archivo": "Modulos pec/PID_00284330.pdf"
+    }
+  ],
+  "temas": [
+    "Acentuación",
+    "Lenguaje no sexista",
+    "Normativa: conjugación verbal",
+    "Normativa: construcción",
+    "Normativa: extranjerismos",
+    "Normativa: gerundio",
+    "Normativa: infinitivo",
+    "Normativa: mayúsculas (Internet)",
+    "Normativa: queísmo y dequeísmo",
+    "Normativa: régimen verbal",
+    "Normativa: verbo haber impersonal",
+    "Orden de la oración",
+    "Ortografía: sobre todo, este, solo, sino",
+    "Precisión léxica: poder + infinitivo",
+    "Precisión léxica: verbos comodín",
+    "Propiedades textuales",
+    "Secuencias textuales y géneros",
+    "Tipología textual"
+  ],
+  "preguntas": [
+    {
+      "id": "pec1-i1-01",
+      "tipo": "huecos",
+      "tema": "Tipología textual",
+      "enunciado": "Lee con atención el texto siguiente y determina el tipo de texto que es (narrativo, descriptivo, expositivo, argumentativo o conversacional) y la secuencia textual que predomina en cada párrafo.",
+      "texto": "La pedagogía Montessori\n\n1. Eve Herrmann no tiene muchos recuerdos de la escuela primaria francesa donde fue a partir de los seis años, solo recuerda que se aburría y que dibujaba mucho porque se lo permitían. La etapa de instituto no fue demasiado agradable: ella tenía ganas de aprender y el centro no respondía a esta necesidad. Herrmann se interesó por el método Montessori cuando nació su primera hija, al ver cómo era la educación francesa. María Montessori, que a principios del siglo pasado creó este método, empezó trabajando con criaturas con necesidades educativas especiales y riesgo de exclusión social. Enseguida entendió que también tenía sentido ofrecer aquella adaptación de espacios y materiales para atender mejor el desarrollo a todos los niños y niñas.\n\n2. El método Montessori se basa en ofrecer unos espacios cuidados, simples y agradables, donde cada elemento tiene sentido para el desarrollo de las criaturas. Dentro de estos espacios, se ofrece libertad de movimiento para que cada niño y niña decida de manera autónoma qué quiere hacer, cuánto tiempo le quiere dedicar, etc. Los materiales han sido diseñados después de muchos años de investigación y observación, y están pensados para desarrollar distintas capacidades y habilidades, que permiten investigar y explorar de forma individual e independiente, posibilitan la repetición y promueven la concentración. Al mismo tiempo, fomentan el control del error, porque es el propio material el que muestra a la criatura si lo ha usado correctamente o no, de manera que el error se introduce en el proceso de aprendizaje de forma positiva.\n\n3. La organización de las criaturas en las escuelas Montessori está pensada para fomentar el sentimiento de comunidad y las interacciones sociales, dado que los alumnos se organizan por franjas de edad amplias: de cero a tres años, de tres a seis, de seis a doce y de doce a dieciocho. Esto facilita que aprendan los unos de los otros y que se ayuden entre ellos. Ahora bien, aunque el método Montessori se centra en el desarrollo de habilidades y capacidades (entre ellas, la creatividad, la autonomía, la experimentación, etc.), todavía se da bastante la espalda a la tecnología. En la mayoría de escuelas Montessori no se usan dispositivos tecnológicos o pantallas en edades tempranas, y en edades más avanzadas se utilizan los ordenadores sobre todo para hacer búsquedas.\n\n4. Al preguntarle a Herrman respecto al futuro del trabajo, la aparición de los robots y cómo preparar a las personas para ser competentes en estos entornos, ella lo tiene bastante claro: \"La base es realmente ayudar a los niños a aprender por ellos mismos, a trabajar por ellos mismos y a empezar una cosa con placer, con alegría, con todo lo que les gusta; de este modo, cuando sean mayores seguirán haciendo lo mismo. Todo evoluciona, y nosotros no sabemos cómo serán las cosas dentro de veinte o treinta años, pero ellos tendrán estas ganas de crear, de actuar, de buscar información… Así pues, los niños evolucionarán de acuerdo con su tiempo.\"",
+      "huecos": [
+        {
+          "etiqueta": "Se trata de un texto (cuyo objetivo es explicar en qué se basa y los objetivos del método Montessori)",
+          "respuestas": [
+            "expositivo"
+          ]
+        },
+        {
+          "etiqueta": "Párrafo 1 – secuencia predominante",
+          "respuestas": [
+            "narrativa"
+          ]
+        },
+        {
+          "etiqueta": "Párrafo 2 – secuencia predominante",
+          "respuestas": [
+            "expositiva"
+          ]
+        },
+        {
+          "etiqueta": "Párrafo 3 – secuencia predominante",
+          "respuestas": [
+            "argumentativa"
+          ]
+        },
+        {
+          "etiqueta": "Párrafo 4 – secuencia predominante",
+          "respuestas": [
+            "argumentativa"
+          ]
+        }
+      ],
+      "explicacion": "Es un artículo de divulgación cuyo objetivo principal es explicar las características de una metodología educativa. El párrafo 3 es argumentativo (contraste «Ahora bien, aunque…» y valoración «todavía se da bastante la espalda a la tecnología»).",
+      "intento": 1,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i1-02",
+      "tipo": "unica",
+      "tema": "Normativa: verbo haber impersonal",
+      "enunciado": "Decide si el uso de la expresión en negrita es correcto en la oración siguiente, y por qué.",
+      "texto": "Hasta hace poco, las grandes empresas confiaban en que no **solían haber** demandas que coordinaran a fiscales de más de un estado.",
+      "opciones": [
+        "No es correcto, porque presenta un problema de significado: no se trata de la frecuencia (\"soler\"), sino de la posibilidad; lo correcto es \"no podían / debían haber\".",
+        "No es correcto, porque hay un problema de construcción: las estructuras con \"haber\" siempre son impersonales, lo correcto es \"no solía haber demandas...\"",
+        "Es correcto.",
+        "No es correcto, porque tiene un problema de forma del verbo: habla de lo que creen las grandes empresas que pasa siempre, debería estar en presente. Lo correcto sería \"no suelen haber\"."
+      ],
+      "correcta": 1,
+      "explicacion": "«Haber» con sentido existencial es impersonal y va en 3.ª persona del singular, también dentro de perífrasis: «no solía haber demandas».",
+      "intento": 1,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i1-03",
+      "tipo": "huecos",
+      "tema": "Precisión léxica: verbos comodín",
+      "enunciado": "Sustituye el verbo «tener» en la oración siguiente por un verbo de significado más preciso (en infinitivo).",
+      "texto": "La empresa **tiene** beneficios cada vez mayores.",
+      "huecos": [
+        {
+          "respuestas": [
+            "obtener",
+            "conseguir",
+            "proporcionar",
+            "generar",
+            "lograr"
+          ]
+        }
+      ],
+      "explicacion": "Varias opciones correctas: obtener, conseguir, proporcionar… Algunos verbos de significado parecido pueden no funcionar en una frase concreta.",
+      "intento": 1,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i1-05",
+      "tipo": "huecos",
+      "tema": "Precisión léxica: verbos comodín",
+      "enunciado": "Sustituye el verbo «decir» en la oración siguiente por un verbo de significado más preciso (en infinitivo).",
+      "texto": "Los estudios **dicen** que el gasto de las empresas en el llamado \"Internet de las cosas\" (IoT) corresponderá al 57 % de los ingresos totales del sector en 2017; en términos de hardware, dicho gasto llegará a los 964.000 millones de dólares.",
+      "huecos": [
+        {
+          "respuestas": [
+            "informar",
+            "indicar",
+            "señalar",
+            "afirmar",
+            "revelar",
+            "estimar",
+            "prever",
+            "pronosticar"
+          ]
+        }
+      ],
+      "explicacion": "Hay varias opciones correctas (informar, indicar, señalar, prever…).",
+      "intento": 1,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i1-06",
+      "tipo": "huecos",
+      "tema": "Ortografía: sobre todo, este, solo, sino",
+      "enunciado": "Selecciona la opción correcta en cada caso.",
+      "plantilla": "{0}, es necesario establecer estándares de gobernanza sobre {1} tipo de datos que tengan en consideración todos los aspectos éticos y de privacidad que conciernen a la información relativa a la salud publicada en las redes sociales. {2} es un aspecto que encontramos no {3} en el ámbito de la salud, {4} que cada vez más vemos que ética e inteligencia artificial son dos elementos clave que no podemos disociar.",
+      "huecos": [
+        {
+          "etiqueta": "Sobre todo / Sobretodo",
+          "respuestas": [
+            "sobre todo"
+          ]
+        },
+        {
+          "etiqueta": "este / éste",
+          "respuestas": [
+            "este"
+          ]
+        },
+        {
+          "etiqueta": "Este / Éste",
+          "respuestas": [
+            "este"
+          ]
+        },
+        {
+          "etiqueta": "solo / sólo",
+          "respuestas": [
+            "solo"
+          ]
+        },
+        {
+          "etiqueta": "sino / si no",
+          "respuestas": [
+            "sino"
+          ]
+        }
+      ],
+      "explicacion": "«Sobre todo» (dos palabras) = 'especialmente'; «sobretodo» es un abrigo. El demostrativo «este» no lleva tilde sea determinante o pronombre (solo se admitía con riesgo de ambigüedad). «Solo» no lleva tilde nunca, ni adjetivo ni adverbio. «Si no» (dos palabras) tiene valor condicional negativo; «sino» (una palabra) en el resto de casos («no solo… sino…»).",
+      "intento": 1,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i1-07",
+      "tipo": "huecos",
+      "tema": "Secuencias textuales y géneros",
+      "enunciado": "Determina a qué tipo de secuencia textual (argumentativa, conversacional, descriptiva, expositiva o narrativa) corresponde el párrafo siguiente, y da un ejemplo de género textual donde podría darse (basta con uno).",
+      "texto": "El cambio climático hace referencia a los cambios a largo plazo de las temperaturas y los patrones climáticos. Estos cambios pueden ser naturales, pero desde el siglo XIX, las actividades humanas han sido el principal motor del cambio climático, debido principalmente a la quema de combustibles fósiles, como el carbón, el petróleo y el gas, lo que produce gases que atrapan el calor.\nAlgunos ejemplos de emisiones de gases de efecto invernadero que provocan el cambio climático son el dióxido de carbono y el metano. Estos proceden del uso de la gasolina para conducir un coche o del carbón para calentar un edificio, por ejemplo. El desmonte de tierras y bosques también puede liberar dióxido de carbono. Los vertederos de basura son una fuente importante de emisiones de metano. La energía, la industria, el transporte, los edificios, la agricultura y el uso del suelo se encuentran entre los principales emisores.",
+      "huecos": [
+        {
+          "etiqueta": "Secuencia textual",
+          "respuestas": [
+            "expositiva"
+          ]
+        },
+        {
+          "etiqueta": "Género textual",
+          "respuestas": [
+            "artículo de divulgación",
+            "informe técnico",
+            "propuesta de proyecto",
+            "tesis doctoral"
+          ]
+        }
+      ],
+      "explicacion": "Expositiva: la finalidad es informar y explicar las causas del cambio climático; primero se define el término y luego se exponen causas con ejemplos. Rasgos: oraciones atributivas (hace referencia a = es), presente de indicativo (producen, proceden, se encuentran) y léxico especializado (patrones climáticos, combustibles fósiles, metano).",
+      "intento": 1,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i1-08",
+      "tipo": "unica",
+      "tema": "Acentuación",
+      "enunciado": "¿Está acentuado correctamente?",
+      "texto": "Y aun asi... No tengo miedo de amar.",
+      "opciones": [
+        "Es correcto",
+        "Falta acentuar \"así\"",
+        "Faltan tres acentos",
+        "Falta acentuar \"así\" y otro acento"
+      ],
+      "correcta": 1,
+      "explicacion": "«Así» es aguda acabada en vocal: lleva tilde. «Aun» va sin tilde porque equivale a 'incluso' («aun así»); «aún» con tilde equivale a 'todavía'.",
+      "intento": 1,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i1-09",
+      "tipo": "unica",
+      "tema": "Acentuación",
+      "enunciado": "¿Está acentuado correctamente?",
+      "texto": "No hago mas que pensar solo en ti.",
+      "opciones": [
+        "Faltan tres acentos",
+        "Sobra un acento",
+        "Falta un acento",
+        "Es correcto"
+      ],
+      "correcta": 2,
+      "explicacion": "Falta la tilde diacrítica en «más» (adverbio de cantidad). «Solo» no lleva tilde y «ti» nunca la lleva.",
+      "intento": 1,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i1-13",
+      "tipo": "huecos",
+      "tema": "Secuencias textuales y géneros",
+      "enunciado": "Determina a qué tipo de secuencia textual (argumentativa, conversacional, descriptiva, expositiva o narrativa) corresponde el párrafo siguiente, y da un ejemplo de género textual donde podría darse (artículo de divulgación, tesis doctoral, artículo de opinión, diario personal, novela, entrevista…).",
+      "texto": "Hay cuestiones acerca del cambio climático sobre las que hay que debatir, por ejemplo, cómo mitigar o cómo adaptarse al calentamiento global. Sin embargo, en lo que se refiere a la existencia, causas y consecuencias inmediatas del calentamiento global, el consenso científico es abrumador.\nAun así, hay una serie conceptos sobre el cambio climático que hay que tener claros para no caer en las trampas de los negacionistas. Afirmaciones del tipo «si no podemos predecir con seguridad qué tiempo hará mañana, cómo vamos a saber qué pasará dentro de 300 años» evidencian, por ejemplo, la confusión entre tiempo y clima.\nAsimismo, para evadir responsabilidades con respecto al calentamiento global, hay quien esgrime argumentos como «el clima es cíclico, ya ha habido períodos de enfriamiento y calentamiento y este es uno más». No obstante, nunca se había producido un calentamiento así en un período de tiempo tan corto. Por este motivo, tiene que haber algo más que lo esté provocando.\nAl igual que los convincentes registros de temperatura, también disponemos de un gran número de observaciones presenciales en muchos sitios diferentes que son coherentes con el calentamiento global. Las capas de hielo se están derritiendo y pierden miles de millones de toneladas de hielo al año. El nivel de los mares está subiendo a ritmo acelerado. Las especies están migrando hacia los polos. Los glaciales se están contrayendo, amenazando las reservas de agua de millones de personas. Cada año se producen más eventos meteorológicos extremos.\nEn conclusión, para un correcto entendimiento del clima, es necesario mirar a todas las evidencias. Lo que se obtiene de ello son muchas observaciones independientes, las cuales apuntan a la misma conclusión: el calentamiento global está ocurriendo.",
+      "huecos": [
+        {
+          "etiqueta": "Secuencia textual",
+          "respuestas": [
+            "argumentativa"
+          ]
+        },
+        {
+          "etiqueta": "Género textual",
+          "respuestas": [
+            "artículo de opinión",
+            "artículo científico",
+            "debate"
+          ]
+        }
+      ],
+      "explicacion": "Sigue la estructura prototípica argumentativa: se presenta el tema planteando la tesis; luego argumentos y contraargumentos; como conclusión, la sentencia del autor. Rasgos: conectores de contraste (Sin embargo, aun así), causa (Por este motivo) y adición (Al igual que… también), palabras de valor subjetivo (disponemos) y estructuras impersonales (hay que debatir, lo que se obtiene). «Artículo de divulgación» no se aceptó.",
+      "intento": 1,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i1-14",
+      "tipo": "unica",
+      "tema": "Orden de la oración",
+      "enunciado": "La siguiente oración presenta un orden poco adecuado de sus elementos, más propio del registro oral que del escrito. Selecciona la propuesta más adecuada para acomodarla a un orden más regular y comprensible.",
+      "texto": "En cuanto a popularidad, Telegram es la gran alternativa a WhatsApp en España. Es porque se trata de un servicio basado en la nube por lo que puede utilizarse de forma simultánea en varios equipos, una de sus ventajas.",
+      "opciones": [
+        "Telegram es la gran alternativa a WhatsApp en España en cuanto a popularidad, porque se trata de un servicio basado en la nube, una de sus ventajas, por lo que puede utilizarse de forma simultánea en varios equipos.",
+        "En cuanto a popularidad, Telegram, un servicio basado en la nube por lo que puede utilizarse de forma simultánea en varios equipos, una de sus ventajas, es la gran alternativa a WhatsApp en España.",
+        "Telegram es la gran alternativa a WhatsApp en España por su popularidad. Una de sus ventajas es que puede utilizarse de forma simultánea en varios equipos, porque se trata de un servicio basado en la nube."
+      ],
+      "correcta": 2,
+      "explicacion": "Orden lógico sujeto-verbo-complementos, sin incisos que separen sujeto y verbo, y cada idea en su oración.",
+      "intento": 1,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i1-16",
+      "tipo": "unica",
+      "tema": "Normativa: mayúsculas (Internet)",
+      "enunciado": "Decide si el uso de la expresión en negrita es correcto en el fragmento siguiente, y por qué.",
+      "texto": "Una foto comprometedora o un comentario desafortunado siguen presentes en **Internet** durante años, lo que puede suponer un problema.",
+      "opciones": [
+        "Es correcto.",
+        "Está mal escrito: es un nombre común, debería estar en minúscula y llevar artículo, \"la internet\".",
+        "Está mal escrito: es un nombre común, debería estar en minúscula y llevar artículo, \"el internet\".",
+        "Está mal escrito: se pronuncia IN-ter-net, de modo que lleva acento en la \"i\".",
+        "Está mal escrito: como es una palabra en inglés, debería estar en cursiva o entre comillas."
+      ],
+      "correcta": 0,
+      "explicacion": "«Internet» se puede escribir con mayúscula inicial (como nombre propio, sin artículo) o en minúscula; está asentado en español y no necesita cursiva.",
+      "intento": 1,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i1-17",
+      "tipo": "unica",
+      "tema": "Normativa: infinitivo",
+      "enunciado": "Decide si el uso de la palabra en negrita es correcto en la oración siguiente, y por qué.",
+      "texto": "Para acabar, **señalar** que nuevos entornos, como Internet, necesariamente generan nuevos conflictos y necesidades que requieren legislación.",
+      "opciones": [
+        "Es incorrecto, porque el verbo \"señalar\" es demasiado impreciso. Una opción correcta sería utilizar un verbo con un significado más específico: \"evidenciar\" o \"hacer notar\".",
+        "Es incorrecto, porque no es normativo que el infinitivo tenga la función de verbo principal de una oración. Una opción correcta sería: \"quisiera señalar\".",
+        "Es correcto.",
+        "Es incorrecto, porque el verbo \"señalar\" necesita una preposición. Una opción correcta sería: \"señalar de que\".",
+        "Es incorrecto, porque es inadecuado utilizar el infinitivo como imperativo. Una opción correcta sería: \"señalad\"."
+      ],
+      "correcta": 1,
+      "explicacion": "Infinitivo introductorio / radiofónico / como verbo principal: la Academia desaconseja este uso independiente. Correcto: «Para acabar, quiero señalar…».",
+      "intento": 1,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i1-19",
+      "tipo": "unica",
+      "tema": "Normativa: conjugación verbal",
+      "enunciado": "Decide si el uso de la palabra en negrita es correcto en la oración siguiente, y por qué.",
+      "texto": "Aunque ninguna constitución recogía hasta ahora explícitamente el derecho al olvido, está claro que legislar para protegerlo no **contradecirá** el espíritu de la ley.",
+      "opciones": [
+        "No es correcto, debería estar en presente, como \"está claro\", porque se expresa una verdad general, que no depende del tiempo (como \"dos más dos son cuatro\").",
+        "Es correcto.",
+        "No es correcto, la forma correcta es \"contradirá\", igual que el futuro de \"decir\" es \"dirá\" y no \"*decirá\".",
+        "Es correcto con este significado metafórico –se contradice algo que en realidad no se ha dicho–, pero debería ser \"contradirá\" si se afirma lo contrario de las palabras realmente dichas por otro.",
+        "Es incorrecto: no se pueden contradecir las leyes, porque no son algo que alguien haya dicho; debería ser \"desmentir\"."
+      ],
+      "correcta": 1,
+      "explicacion": "DPD: «contradecir» se conjuga como «decir», pero en el futuro y el condicional se emplean con normalidad tanto las formas irregulares como las regulares: contradiré o contradeciré, contradiría o contradeciría. El imperativo es «contradice» (no *contradí) y el participio «contradicho» (no *contradecido).",
+      "intento": 1,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i1-22",
+      "tipo": "huecos",
+      "tema": "Precisión léxica: poder + infinitivo",
+      "enunciado": "Escribe \"necesario\" o \"superfluo\" para cada oración, según si la perífrasis poder + infinitivo (en negrita) es un uso adecuado o superfluo.",
+      "items": [
+        {
+          "texto": "1. Japón **puede presumir** de haber conseguido operar el primer motor de detonación rotativa en el espacio, que no es poco.",
+          "huecos": [
+            {
+              "etiqueta": "Se trata de un uso",
+              "respuestas": [
+                "necesario"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "2. El sistema operativo móvil de Google no integra ningún sistema interno para **poder generar** emojis con tu cara. Por eso, es necesario delegar en aplicaciones de terceros que, por lo general, también tienen versiones disponibles para iOS.",
+          "huecos": [
+            {
+              "etiqueta": "Se trata de un uso",
+              "respuestas": [
+                "superfluo"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "3. La nueva función, denominada Time Insights, obtendrá los datos de la agenda del usuario y los cruzará para **poder ofrecer** información segmentada, como el número de horas que ha invertido en reuniones con un solo interlocutor, con varios, encuentros recurrentes con el equipo o reuniones puntuales con personas no habituales, como nuevos clientes.",
+          "huecos": [
+            {
+              "etiqueta": "Se trata de un uso",
+              "respuestas": [
+                "superfluo"
+              ]
+            }
+          ]
+        }
+      ],
+      "explicacion": "Si al quitar «poder» la oración funciona igual, es superfluo («para generar», «para ofrecer»). En 1, «puede presumir» aporta matiz de capacidad/legitimidad.",
+      "intento": 1,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i2-01",
+      "tipo": "unica",
+      "tema": "Acentuación",
+      "enunciado": "¿Está acentuado correctamente?",
+      "texto": "Se lo que quieras ser.",
+      "opciones": [
+        "Es correcto",
+        "Faltan dos acentos",
+        "Falta un acento",
+        "Faltan tres acentos"
+      ],
+      "correcta": 2,
+      "explicacion": "Falta la tilde diacrítica en «Sé» (verbo saber): «Sé lo que quieras ser».",
+      "intento": 2,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i2-02",
+      "tipo": "huecos",
+      "tema": "Propiedades textuales",
+      "enunciado": "En el texto siguiente, se ha transgredido una propiedad textual. Indica cuál y en qué consiste la transgresión.",
+      "contexto": "Correo electrónico profesional",
+      "texto": "En consecuencia, necesitamos conocer con más detalle vuestro producto Colorize Photos. Por una parte, necesitamos más datos técnicos sobre las prestaciones del programa: necesitamos saber si es posible instalarlo en cualquier ordenador de gama media o qué requisitos de memoria, gráficos, etc. necesita cumplir un dispositivo para usarlo; también necesitamos que nos informéis de si acepta cualquier tipo de archivos –vídeo y foto– o qué restricciones tiene; necesitamos tener en cuenta qué formación necesitarían nuestros técnicos para manejar el programa. También necesitamos un dosier técnico con todas las especificaciones y, por último, necesitamos un presupuesto, para saber si la inversión está dentro de nuestras posibilidades.",
+      "plantilla": "La propiedad transgredida es la de {0} ya que presenta una repetición innecesaria de las palabras \"necesitar\" que podría ser evitada con el uso de {1} u otros mecanismos.",
+      "huecos": [
+        {
+          "respuestas": [
+            "cohesión"
+          ]
+        },
+        {
+          "respuestas": [
+            "sinónimos"
+          ]
+        }
+      ],
+      "explicacion": "La repetición léxica innecesaria es un fallo de cohesión; se resuelve con sinónimos, pronombres, elipsis, etc.",
+      "intento": 2,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i2-03",
+      "tipo": "huecos",
+      "tema": "Secuencias textuales y géneros",
+      "enunciado": "Determina a qué tipo de secuencia textual (narrativa, descriptiva, expositiva, argumentativa o conversacional) corresponden los párrafos siguientes, referidos a una imagen de basura en una playa, y da un ejemplo de género textual donde podrían darse (artículo de divulgación, tesis doctoral, artículo de opinión, diario personal, novela, entrevista…). Hay varias respuestas válidas para el género; basta con una.",
+      "items": [
+        {
+          "texto": "1. La basura se acumula entre los guijarros y los residuos arrastrados por el mar. Restos de plástico, lo que parecen colillas de un llamativo color naranja a la derecha y, sobre todo, la botella del centro ocultan la arena por completo.",
+          "huecos": [
+            {
+              "etiqueta": "Secuencia textual",
+              "respuestas": [
+                "descriptiva"
+              ]
+            },
+            {
+              "etiqueta": "Género textual",
+              "respuestas": [
+                "tesis doctoral",
+                "propuesta de proyecto",
+                "diario personal",
+                "artículo científico",
+                "informe técnico",
+                "artículo periodístico",
+                "novela"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "2. La primera vez que Marta vio en primera persona lo que ha dado en llamarse \"mar de plástico\", se le cayó el alma a los pies. No daba crédito a que hubiera tanta basura junta a lo largo de kilómetros y kilómetros de costa, aparentemente traída a las playas por las mareas. Fue entonces cuando decidió apuntarse al cuerpo de voluntarios.",
+          "huecos": [
+            {
+              "etiqueta": "Secuencia textual",
+              "respuestas": [
+                "narrativa"
+              ]
+            },
+            {
+              "etiqueta": "Género textual",
+              "respuestas": [
+                "entrevista",
+                "artículo periodístico",
+                "novela"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "3. Por sus características físicas y químicas, el plástico es un material muy duradero y difícil de degradar por los microorganismos que se encuentran en la naturaleza: puede permanecer casi intacto durante siglos. Se calcula que cada segundo se arrojan más de 200 kilos de plástico a mares y océanos. El 70 % se va al fondo marino y el 15 % se queda flotando.",
+          "huecos": [
+            {
+              "etiqueta": "Secuencia textual",
+              "respuestas": [
+                "expositiva"
+              ]
+            },
+            {
+              "etiqueta": "Género textual",
+              "respuestas": [
+                "tesis doctoral",
+                "propuesta de proyecto",
+                "artículo científico",
+                "informe técnico",
+                "artículo periodístico"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "4. —¿Crees que es posible reducir los residuos que acaban en los mares y océanos?\n—Todo es posible, pero hay que tener claro que serán necesarias muchas transformaciones y ciertos sacrificios.",
+          "huecos": [
+            {
+              "etiqueta": "Secuencia textual",
+              "respuestas": [
+                "conversacional"
+              ]
+            },
+            {
+              "etiqueta": "Género textual",
+              "respuestas": [
+                "entrevista",
+                "debate",
+                "novela"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "5. Es indudable que la evolución de los hábitos de consumo, sumada al crecimiento de la población humana, ha conllevado el aumento de la basura que generamos. Por ese motivo, muchos temen que reducir estos residuos pase necesariamente por frenar el progreso y retroceder en las comodidades a las que nos hemos acostumbrado. Sin embargo, sería posible reducir al menos los residuos más contaminantes con unos simples cambios en nuestra vida cotidiana que nada tienen que ver con perder, y todo con ganar.",
+          "huecos": [
+            {
+              "etiqueta": "Secuencia textual",
+              "respuestas": [
+                "argumentativa"
+              ]
+            },
+            {
+              "etiqueta": "Género textual",
+              "respuestas": [
+                "tesis doctoral",
+                "propuesta de proyecto",
+                "artículo científico",
+                "informe técnico",
+                "entrevista",
+                "artículo periodístico",
+                "debate"
+              ]
+            }
+          ]
+        }
+      ],
+      "explicacion": "Soluciones de secuencia: 1 descriptiva, 2 narrativa, 3 expositiva, 4 conversacional, 5 argumentativa. En el 5, «artículo de opinión» NO se acepta: según la profesora, el texto no usa fórmulas estereotipadas de opinión («a mi parecer», «en mi opinión») ni avala con ejemplos concretos; usa expresiones de futuro («sería posible») e inconcretas («al menos»), con tono expositivo-científico. (Las mayúsculas/minúsculas no importan; en la reclamación se aceptaron.)",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-04",
+      "tipo": "multiple",
+      "tema": "Lenguaje no sexista",
+      "enunciado": "Selecciona, en cada caso, la opción más adecuada o recomendable teniendo en cuenta un uso no sexista del lenguaje y la intención de incluir y visibilizar ambos sexos. Cada número tiene dos opciones (a o b): selecciona solo la más adecuada.",
+      "opciones": [
+        "1 (a) El solicitante puede tramitar el informe únicamente desde la Sede electrónica de la Seguridad Social.",
+        "1 (b) La persona solicitante puede tramitar el informe únicamente desde la Sede electrónica de la Seguridad Social.",
+        "2 (a) El diálogo fue conducido por la vicepresidenta de Investigación y Técnica, Matilde Izquierdo, y el vicepresidente de Organización y Relaciones Institucionales, Rodrigo Palmés.",
+        "2 (b) El diálogo fue conducido por los vicepresidentes de Investigación y Técnica y de Organización y Relaciones Institucionales, Matilde Izquierdo y Rodrigo Palmés.",
+        "3 (a) En caso de avería, avisad al informático.",
+        "3 (b) En caso de avería, avisad al personal de informática.",
+        "4 (a) Inés Juste asumirá las funciones de vicepresidenta de la compañía.",
+        "4 (b) Inés Juste asumirá las funciones de vicepresidente de la compañía.",
+        "5 (a) CARREÑO BUSTAMANTE, M. T. Gestión del conocimiento para la innovación de los programas de Derecho e Ingeniería de Sistemas y Telecomunicaciones. Bogotá: Editorial Universidad del Rosario, 2000. ISBN 9587843940.",
+        "5 (b) CARREÑO BUSTAMANTE, María Teresa. Gestión del conocimiento para la innovación de los programas de Derecho e Ingeniería de Sistemas y Telecomunicaciones. Bogotá: Editorial Universidad del Rosario, 2000. ISBN 9587843940."
+      ],
+      "correctas": [
+        1,
+        2,
+        5,
+        6,
+        9
+      ],
+      "explicacion": "Se prefieren genéricos/colectivos («la persona solicitante», «el personal de informática»), visibilizar ambos sexos con sus cargos en femenino y masculino, el femenino del cargo («vicepresidenta», cf. Fundéu sobre «presidenta») y el nombre completo en las referencias bibliográficas (visibiliza a la autora).",
+      "intento": 2,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i2-05",
+      "tipo": "unica",
+      "tema": "Normativa: régimen verbal",
+      "enunciado": "Decide si el uso de la expresión en negrita es correcto en la oración siguiente, y por qué.",
+      "texto": "A pesar de que pueda parecer lo contrario, cualquier persona puede **advertir de** que sus datos más personales permanecen en Internet: aparecerán con solo teclear su nombre en un buscador.",
+      "opciones": [
+        "Es correcto.",
+        "Es incorrecto, por un problema de significado. \"Advertir\" significa \"aconsejar\", \"hacer una advertencia\", está mal usado como \"comprobar\", \"notar\".",
+        "Es incorrecto, porque hay un problema de construcción. \"Advertir\" se construye con subjuntivo y sin \"de\": \"advertir que… permanezcan\".",
+        "Es incorrecto, porque hay un problema de construcción. \"Advertir\" se construye con subjuntivo: \"advertir de que… permanezcan\".",
+        "Es incorrecto, por un problema de significado. Con el valor de \"percibir, notar, darse cuenta\" se usa sin \"de\", debería ser \"advertir que sus datos…\"."
+      ],
+      "correcta": 4,
+      "explicacion": "DPD: cuando «advertir» significa 'darse cuenta [de algo]' o 'reparar [en algo]' es transitivo y es incorrecto usarlo con la preposición «de» (dequeísmo): «advirtió que había alguien más». Cuando significa 'poner algo en conocimiento de alguien' admite «advertir [a alguien] de algo» o «advertir [algo] a alguien». Cuando significa 'aconsejar' es transitivo sin preposición.",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-06",
+      "tipo": "unica",
+      "tema": "Normativa: gerundio",
+      "enunciado": "Decide si el uso de la palabra en negrita es correcto en la oración siguiente, y por qué.",
+      "texto": "Bastará con responder afirmativamente cuando la aplicación pida el acceso la primera vez, **manteniendo** la aplicación automáticamente la misma configuración en consultas posteriores.",
+      "opciones": [
+        "Es correcto, porque la acción de mantener la configuración no es simultánea a la acción de responder afirmativamente.",
+        "Es correcto, porque \"mantener\" puede significar \"conservar\", y la aplicación conserva los datos.",
+        "Es incorrecto, porque la oración está desordenada y no se entiende. Lo correcto sería: \"Bastará con responder afirmativamente cuando la aplicación pida el acceso la primera vez, manteniendo la aplicación la misma configuración en consultas posteriores automáticamente.\"",
+        "Es incorrecto, porque no es normativo utilizar la forma de gerundio cuando indica un acto posterior al señalado por el verbo principal, del cual depende."
+      ],
+      "correcta": 3,
+      "explicacion": "Para que el gerundio esté bien usado, la acción que expresa debe ser anterior o simultánea a la del verbo principal. La Nueva gramática señala que debe evitarse cuando denota una acción posterior («estudió en Madrid yéndose después a Soria»). Se admite cuando las acciones son casi simultáneas («Resbaló, golpeándose la cabeza») o cuando indica consecuencia («El río se desbordó, obligando a los habitantes a huir»).",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-07",
+      "tipo": "unica",
+      "tema": "Propiedades textuales",
+      "enunciado": "En el texto siguiente, se ha transgredido una propiedad textual. Indica cuál.",
+      "contexto": "Artículo divulgativo",
+      "texto": "Ciertos entornos familiares no resultan propicios para la adquisición de pautas de conducta sanas y socialmente adaptadas. Los entornos familiares rígidos, caracterizados por un estilo educativo autoritario, propician el desarrollo de hijos dependientes, irresponsables o rebeldes. Pueden actuar en oposición a las normas de los padres. Pueden experimentar sentimientos de rabia y rencor hacia sus padres. Un entorno familiar permisivo o desestructurado, con normas inexistentes o inconsistentes, no ayuda al establecimiento de un repertorio de conductas saludables y de un autocontrol adecuado en el adolescente. No ofrece un apoyo emocional apropiado. Muchos de los hijos crecidos en este ambiente pueden resultar egocéntricos, caprichosos e impulsivos. No han interiorizado los límites necesarios.",
+      "opciones": [
+        "Cohesión",
+        "Adecuación",
+        "Coherencia"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay un problema de cohesión: no hay conectores que relacionen las oraciones y el estilo es muy segmentado.",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-08",
+      "tipo": "huecos",
+      "tema": "Precisión léxica: poder + infinitivo",
+      "enunciado": "Escribe \"necesario\" o \"superfluo\" para cada oración, según si la perífrasis poder + infinitivo (en negrita) es un uso adecuado (incide en el significado) o superfluo (podría simplificarse). Truco: si al quitar el verbo poder la oración funciona igual, muy posiblemente es superfluo.",
+      "items": [
+        {
+          "texto": "1. China endurece su lucha contra la \"adicción a los videojuegos\": los menores solo **podrán jugar** el fin de semana durante una hora al día.",
+          "huecos": [
+            {
+              "etiqueta": "Se trata de un uso",
+              "respuestas": [
+                "necesario"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "2. Google ha subrayado que la información sobre el tiempo empleado en reuniones solo **podrá verla** el propio usuario, no los jefes, a menos que estos tengan permiso para administrar el calendario de otras personas.",
+          "huecos": [
+            {
+              "etiqueta": "Se trata de un uso",
+              "respuestas": [
+                "superfluo"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "3. A diferencia de los enfoques anteriores, que se centraban en la ortografía y en las señales para mover el brazo o la mano, el enfoque de las neuroprótesis de Chang consiste en traducir las señales destinadas a controlar los músculos del sistema vocal para **poder producir** sonidos.",
+          "huecos": [
+            {
+              "etiqueta": "Se trata de un uso",
+              "respuestas": [
+                "superfluo"
+              ]
+            }
+          ]
+        }
+      ],
+      "explicacion": "1: necesario (expresa permiso/restricción). 2: superfluo («solo la verá el propio usuario»). 3: superfluo («para producir sonidos»).",
+      "intento": 2,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i2-09",
+      "tipo": "unica",
+      "tema": "Normativa: extranjerismos",
+      "enunciado": "Decide si el uso de la expresión en negrita es correcto en el fragmento siguiente, y por qué.",
+      "texto": "Diversos estudios internacionales afirman que el robo de identidad digital se ha convertido en el delito del siglo XXI y que es una de las actividades ilícitas de mayor trascendencia económica. Aunque el robo de identidad puede ocurrir de diversas maneras (desde el robo de información a empresas que manejan datos hasta el **phishing**), su elemento básico es la obtención de información personal ajena para obtener algún beneficio.",
+      "opciones": [
+        "Es correcto, porque está aceptado el uso de términos extranjeros cuando resultan más precisos y no existe una opción asentada en español.",
+        "Es incorrecto, porque el término técnico Phishing debería llevar la inicial en mayúscula.",
+        "Es incorrecto, porque cuando se utilizan términos extranjeros han de ir marcados en cursiva. Lo correcto sería phishing (en cursiva).",
+        "Es correcto, aunque es más recomendable utilizar términos en español, aunque no se encuentren asentados, como sería \"pesca por internet\", en este caso."
+      ],
+      "correcta": 2,
+      "explicacion": "Los extranjerismos crudos (no adaptados) deben marcarse en cursiva.",
+      "intento": 2,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i2-10",
+      "tipo": "huecos",
+      "tema": "Precisión léxica: verbos comodín",
+      "enunciado": "Sustituye el verbo «hacer» en la oración siguiente por un verbo de significado más preciso (escríbelo en infinitivo).",
+      "texto": "Arthur Samuel **hizo** un programa que usaba un algoritmo muy sencillo para evaluar qué movimientos eran mejores para ganar, a partir de una base de datos que contenía centenares de partidas.",
+      "huecos": [
+        {
+          "respuestas": [
+            "crear",
+            "desarrollar",
+            "diseñar",
+            "programar",
+            "elaborar",
+            "escribir"
+          ]
+        }
+      ],
+      "explicacion": "Hay varias opciones correctas (crear, desarrollar, diseñar…). Algunos verbos de significado parecido pueden no funcionar en una frase concreta.",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-11",
+      "tipo": "unica",
+      "tema": "Orden de la oración",
+      "enunciado": "La siguiente oración presenta un orden poco adecuado de sus elementos, más propio del registro oral que del escrito. Selecciona la propuesta más adecuada para acomodarla a un orden más regular y comprensible.",
+      "texto": "El programa de ayudas Inteligencia Artificial Aplicada 2022, lo ha puesto en marcha, con el fin de activar la oferta y la demanda y mejorar la eficiencia y competitividad del tejido empresarial vasco, la SPRI, organismo perteneciente a la Consejería de Industria del Gobierno Vasco.",
+      "opciones": [
+        "La SPRI, organismo perteneciente a la Consejería de Industria del Gobierno Vasco, ha puesto en marcha el programa de ayudas Inteligencia Artificial Aplicada 2022 con el fin de activar la oferta y la demanda y mejorar la eficiencia y competitividad del tejido empresarial vasco.",
+        "La SPRI, organismo perteneciente a la Consejería de Industria del Gobierno Vasco, con el fin de activar la oferta y la demanda y mejorar la eficiencia y competitividad del tejido empresarial vasco, ha puesto en marcha el programa de ayudas Inteligencia Artificial Aplicada 2022.",
+        "Con el fin de activar la oferta y la demanda y mejorar la eficiencia y competitividad del tejido empresarial vasco, la SPRI, organismo perteneciente a la Consejería de Industria del Gobierno Vasco, ha puesto en marcha el programa de ayudas Inteligencia Artificial Aplicada 2022."
+      ],
+      "correcta": 0,
+      "explicacion": "Orden lógico: sujeto + verbo + complementos (S-V-CD-CC), sin separar sujeto y verbo con incisos largos.",
+      "intento": 2,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i2-12",
+      "tipo": "unica",
+      "tema": "Acentuación",
+      "enunciado": "¿Está acentuado correctamente?",
+      "texto": "Es un día nuevo. Si lo deseas.",
+      "opciones": [
+        "Falta un acento",
+        "Es correcto, no se puede poner ningún acento más",
+        "Es correcto",
+        "Sobra el acento (en la letra pequeña)"
+      ],
+      "correcta": 2,
+      "explicacion": "«Si» es aquí conjunción condicional (sin tilde); «día» lleva tilde por hiato.",
+      "intento": 2,
+      "fuente_explicacion": "propia"
+    },
+    {
+      "id": "pec1-i2-13",
+      "tipo": "huecos",
+      "tema": "Secuencias textuales y géneros",
+      "enunciado": "Determina a qué tipo de secuencia textual (argumentativa, conversacional, descriptiva, expositiva o narrativa) corresponde el párrafo siguiente, y da un ejemplo de género textual donde podría darse (basta con uno).",
+      "texto": "P. ¿Es el futuro?\nR. El futuro, y lo estamos viviendo ahora, es saber utilizar la inteligencia artificial (IA) como una herramienta, no como un ente que vive solo y va a funcionar por libre.\nP. ¿Y anticiparse al futuro crea algún problema moral?\nR. Todo lo que la IA potencie, automatice y optimice tiene que ser beneficioso para nosotros. Tiene que estar dentro de unos parámetros de seguridad y de protección, para que nadie se aproveche de ella. Debe usarse para que el mundo sea menos complicado y podamos tener servicios mejores y optimizados, y que cuesten menos dinero.\nP. Es lo ideal. Pero también hay usos perniciosos, ¿no es así?\nR. Muchas empresas han venido usando la IA de manera no muy legal, más bien aprovechándose de las personas: de sus adicciones, de sus debilidades mentales. Y esos usos tienen que acabar.\n[…]\nP. ¿Usted tiene Alexa?\nR. Yo no tengo Alexa. Y apago el micrófono de los móviles y de todo lo que tenga cerca, a veces durante un día y medio, para hacérselo más difícil.",
+      "huecos": [
+        {
+          "etiqueta": "Secuencia textual",
+          "respuestas": [
+            "conversacional"
+          ]
+        },
+        {
+          "etiqueta": "Género textual",
+          "respuestas": [
+            "entrevista",
+            "debate",
+            "diario personal"
+          ]
+        }
+      ],
+      "explicacion": "Secuencia conversacional: los párrafos se estructuran por turnos de habla (P, pregunta; R, respuesta), con pronombres personales y uso de la primera y segunda persona (yo, usted). Género: entrevista (el corrector proponía «diario personal», pero en la revisión se aceptó «entrevista»).",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-15",
+      "tipo": "huecos",
+      "tema": "Normativa: verbo haber impersonal",
+      "enunciado": "Selecciona la opción correcta en cada caso (forma del verbo haber).",
+      "items": [
+        {
+          "texto": "____ muchas dificultades de acceso a los datos abiertos e informaciones necesarias para los procesos de investigación. (Suele haber / Suelen haber)",
+          "huecos": [
+            {
+              "respuestas": [
+                "suele haber"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "____ diversas notificaciones de irregularidades en el sistema de adjudicación de vacantes. (Hubo / Hubieron)",
+          "huecos": [
+            {
+              "respuestas": [
+                "hubo"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "La empresa suministradora de datos ha emitido un comunicado en el que admite que ____ uno o varios fallos de seguridad. (ha habido / han habido)",
+          "huecos": [
+            {
+              "respuestas": [
+                "ha habido"
+              ]
+            }
+          ]
+        }
+      ],
+      "explicacion": "DPD: «haber» es impersonal cuando significa 'existir, ocurrir', por lo que solo se conjuga en 3.ª persona del singular, en tiempos simples y compuestos (hay, había, hubo, ha habido, habrá, habría, haya). Son incorrectas «habían problemas» o «han habido problemas»; también en perífrasis: «suele haber», «va a haber».",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-16",
+      "tipo": "huecos",
+      "tema": "Precisión léxica: verbos comodín",
+      "enunciado": "Sustituye el verbo «poner» en la oración siguiente por un verbo de significado más preciso (en infinitivo).",
+      "texto": "La voluntad del proyecto es **poner** un instrumento tecnológico en el cual las personas que configuran el ecosistema (productoras, cooperativas de segundo grado que actúan de intermediarias y las propias consumidoras) sean propietarias de la plataforma.",
+      "huecos": [
+        {
+          "respuestas": [
+            "establecer",
+            "ofrecer",
+            "configurar",
+            "crear",
+            "implantar",
+            "desarrollar"
+          ]
+        }
+      ],
+      "explicacion": "Varias opciones correctas: ofrecer, configurar, establecer… Algunos verbos de significado parecido pueden no funcionar en una frase concreta.",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-17",
+      "tipo": "huecos",
+      "tema": "Secuencias textuales y géneros",
+      "enunciado": "Determina a qué tipo de secuencia textual (narrativa, descriptiva, expositiva, argumentativa o conversacional) corresponden los párrafos siguientes, referidos al azúcar, y proporciona un ejemplo de género textual donde podrían darse (basta con uno).",
+      "items": [
+        {
+          "texto": "1. En la región de Isaan, una de las más pobres de Tailandia, vivía Bua Lai. La mujer, menuda, con la tez tostada por el sol y las manos llenas de heridas, había comenzado a cortar caña de azúcar diez años atrás, cuando a su marido le detectaron un cáncer de huesos y tuvo que dejar el trabajo. A sus 56 años, como cada mes de noviembre, cuando las lluvias del monzón comenzaron a arreciar, Bua Lai volvió a afilar su machete y se preparó para pasar los cinco meses siguientes dando golpes a los gruesos tallos de la caña de azúcar.",
+          "huecos": [
+            {
+              "etiqueta": "Secuencia textual",
+              "respuestas": [
+                "narrativa"
+              ]
+            },
+            {
+              "etiqueta": "Género textual",
+              "respuestas": [
+                "diario personal",
+                "novela",
+                "artículo periodístico",
+                "entrevista"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "2. Los terrones, más de una docena, están apilados sobre una superficie oscura y satinada, que los refleja y resalta su intenso color blanco. Parece que se hallan sobre una mesa, listos para ser utilizados.",
+          "huecos": [
+            {
+              "etiqueta": "Secuencia textual",
+              "respuestas": [
+                "descriptiva"
+              ]
+            },
+            {
+              "etiqueta": "Género textual",
+              "respuestas": [
+                "artículo periodístico",
+                "novela",
+                "diario personal"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "3. —La OMS estudia reducir a la mitad las cantidades máximas recomendadas para el consumo de azúcar. ¿Qué significa?\n—Pasar del 10 % actual a un 5 %. Es decir, que de todas las calorías que ingerimos cada día, las que proceden de los azúcares sencillos no supongan más del 5 %.\n—Parece poco…\n—Sí, y por eso es importante aclarar a qué nos referimos cuando hablamos de azúcar.\n—¿Qué alimentos esconden azúcares?\n—El azúcar, en muchos casos, se identifica por el sabor, aunque hay excepciones. La tónica, por ejemplo, es de sabor amargo por la quinina y, sin embargo, tiene una cantidad de azúcar enorme. Otros alimentos salados, como la salsa césar, la mayonesa o el kétchup también contienen unos niveles de azúcar que se podrían disminuir. Y por supuesto, las bebidas azucaradas, los «refrescos», contienen muchísimo azúcar: unos 35 o 40 gramos por lata.",
+          "huecos": [
+            {
+              "etiqueta": "Secuencia textual",
+              "respuestas": [
+                "conversacional"
+              ]
+            },
+            {
+              "etiqueta": "Género textual",
+              "respuestas": [
+                "entrevista",
+                "debate"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "4. La sacarosa es un disacárido formado por una molécula de glucosa y una de fructosa, que se obtiene principalmente de la caña de azúcar o de la remolacha. El 27 % de la producción total mundial se realiza a partir de la remolacha y el 73 % a partir de la caña de azúcar. Funde a los 160 °C y calentada a 210 °C se transforma en una masa de color pardo denominada caramelo, utilizada en la elaboración de dulces y pasteles, así como para la saborización y coloración de líquidos. Si se calienta por encima de 145 °C en presencia de compuestos amino (NH2), derivados por ejemplo de proteínas, tiene lugar el complejo sistema de reacciones de Maillard, que genera colores, olores y sabores generalmente apetecibles, y también pequeñas cantidades de compuestos indeseables.",
+          "huecos": [
+            {
+              "etiqueta": "Secuencia textual",
+              "respuestas": [
+                "expositiva"
+              ]
+            },
+            {
+              "etiqueta": "Género textual",
+              "respuestas": [
+                "informe técnico",
+                "artículo científico",
+                "tesis doctoral",
+                "propuesta de proyecto",
+                "artículo periodístico"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "5. Las estanterías de los supermercados y establecimientos alimentarios cada vez ofrecen más alternativas al azúcar blanco. En muchos casos, estos productos se venden como opciones dietéticas para desterrar el azúcar refinado de la dieta. La miel, por ejemplo, es una de las recomendaciones estrella a la hora de sustituir el azúcar porque aporta minerales. A pesar de ello, los nutricionistas avisan de que, en la mayoría de los casos, el aporte calórico de estos productos es igual o similar al del azúcar blanco y que, en contra de lo que se piensa, no tienen más nutrientes. Por ese motivo, es necesario reeducar nuestro paladar hacia productos no tan dulces. Si bien \"el azúcar no es veneno\", es un saborizante superfluo y hay que consumirlo con moderación.",
+          "huecos": [
+            {
+              "etiqueta": "Secuencia textual",
+              "respuestas": [
+                "argumentativa"
+              ]
+            },
+            {
+              "etiqueta": "Género textual",
+              "respuestas": [
+                "artículo periodístico"
+              ]
+            }
+          ]
+        }
+      ],
+      "explicacion": "Secuencias: 1 narrativa, 2 descriptiva, 3 conversacional, 4 expositiva, 5 argumentativa. En el 5, «debate» no se aceptó: la respuesta correcta era «artículo periodístico».",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-19",
+      "tipo": "huecos",
+      "tema": "Tipología textual",
+      "enunciado": "Lee con atención el texto y determina el tipo de texto que es (narrativo, descriptivo, expositivo, argumentativo o conversacional) y la secuencia textual que predomina en cada párrafo.",
+      "texto": "Google crea la tecnología de Blade Runner para ampliar detalles de una foto\n\n1. Rick Deckard, interpretado por Harrison Ford, encontró una foto en el fondo de un cajón en casa del replicante al que intentaba eliminar. La foto, en papel, era borrosa, pero su versátil ordenador –que respondía a comandos de voz, pero, paradójicamente funcionaba con un viejo monitor de tubo– logró ampliar hasta extremos increíbles esa imagen impresa en papel y posteriormente escaneada: fue capaz de interpolar de forma inteligente los detalles hasta hacerlos nítidos yendo más allá de la resolución que tenía la propia imagen en el soporte de papel y tras un biombo pudimos ver una figura humana e incluso una serpiente.\n\n2. Según informa el blog Petapixel, esto ha dejado de ser ciencia ficción para convertirse en realidad. Google lo ha logrado utilizando su avanzada tecnología de inteligencia artificial. El proyecto se denomina Pixel Recursive Super Resolution y la empresa ha divulgado un documento en el que muestra que es posible recuperar formas nítidas a partir de imágenes con tan solo 64 píxeles, 8 de alto por 8 de ancho –una resolución muy inferior a la que componían, por ejemplo, las piezas de un mosaico romano– para formar un rostro medianamente reconocible. A pesar de que la herramienta dista de ser infalible en su estado actual de desarrollo, este método de interpolación de imágenes parece que puede llegar a ser mucho más efectivo que los que actualmente usan los programas de tratamiento de imágenes, como Photoshop.\n\n3. Sin embargo, esta tecnología no solo tiene aplicaciones lúdicas; por el contrario, un importante dilema ético se plantea ante las posibilidades que el programa abre en el campo de la vigilancia. El informe de una agrupación de movimientos sociales europeos ya se ha manifestado en contra de las cámaras presentes en todos los espacios públicos: explica cómo este avance técnico magnificará el nivel de control sobre el individuo que ya ahora resulta excesivo. Consideran imprescindible modernizar la legislación para proteger la intimidad y el derecho a la propia imagen que una tecnología como esta pone en peligro. En cambio, portavoces del gobierno aseguran que la alarma es infundada y que esta tecnología contribuirá a garantizar la seguridad y facilitar la lucha antiterrorista.\n\n4. Una versión beta está disponible como aplicación para dispositivos móviles. Se puede descargar en Google Play Store y pronto estará disponible también para Apple. Con ella, será posible ampliar la definición del zoom digital muy por encima de la calidad que ofrecía el mítico Lumia 1020 y a partir de archivos con mucha menos calidad. No solo podrá utilizarse para tomar nuevas fotos, sino también para ampliar detalles interesantes de las fotos que guardadas en la cámara. Todo ello, completamente gratis en este momento. Así que hay que darse prisa, porque la nueva versión que se pondrá a la venta el mes que viene será de pago y demuestra un gran potencial práctico en aplicaciones como Google Fotos. Los participantes que valoren la aplicación podrán actualizarla sin coste alguno.",
+      "huecos": [
+        {
+          "etiqueta": "Se trata de un texto (cuyo objetivo es explicar las características y aplicaciones de un nuevo proyecto)",
+          "respuestas": [
+            "expositivo"
+          ]
+        },
+        {
+          "etiqueta": "Párrafo 1 – secuencia predominante",
+          "respuestas": [
+            "narrativa"
+          ]
+        },
+        {
+          "etiqueta": "Párrafo 2 – secuencia predominante",
+          "respuestas": [
+            "descriptiva"
+          ]
+        },
+        {
+          "etiqueta": "Párrafo 3 – secuencia predominante",
+          "respuestas": [
+            "argumentativa"
+          ]
+        },
+        {
+          "etiqueta": "Párrafo 4 – secuencia predominante",
+          "respuestas": [
+            "argumentativa"
+          ]
+        }
+      ],
+      "explicacion": "Es un artículo de divulgación (texto expositivo). Párrafo 2: predomina la descripción, porque se centra sobre todo en explicar las características del producto. Párrafo 4: es argumentativo porque usa la información (disponibilidad en Google Play, lanzamiento para Apple, resultados, «hay que darse prisa») para influir con datos en los posibles compradores; se puede argumentar sin exponer una opinión explícita. (Respuesta confirmada por la profesora en la reclamación.)",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-20",
+      "tipo": "huecos",
+      "tema": "Normativa: queísmo y dequeísmo",
+      "enunciado": "Escribe \"que\" o \"de que\" en cada caso.",
+      "items": [
+        {
+          "texto": "La pasión por el trabajo es una cualidad indispensable para ser un buen profesional de la programación y es más común a medida ____ se acumula experiencia.",
+          "huecos": [
+            {
+              "respuestas": [
+                "que"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "En caso ____ TecnoSoft no pueda entregar todos los productos solicitados se procederá a anular el pedido.",
+          "huecos": [
+            {
+              "respuestas": [
+                "de que"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "Ambas partes acordaron ____ el cliente pagaría el servicio a partir de marzo de 2022.",
+          "huecos": [
+            {
+              "respuestas": [
+                "que"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "La mejor manera de aprovechar la experiencia del metaverso es mediante las gafas 3D, a pesar ____ también puede establecerse conexión con este mundo virtual mediante dispositivos más convencionales como ordenadores, móviles o tabletas.",
+          "huecos": [
+            {
+              "respuestas": [
+                "de que"
+              ]
+            }
+          ]
+        },
+        {
+          "texto": "La abogada se basó en el hecho ____ los criterios aplicados eran arbitrarios y discriminatorios.",
+          "huecos": [
+            {
+              "respuestas": [
+                "de que"
+              ]
+            }
+          ]
+        }
+      ],
+      "explicacion": "Queísmo: supresión indebida de «de» (no debe omitirse con verbos de régimen —acordarse de, alegrarse de, convencer de…—, con sustantivos/adjetivos que piden complemento —a condición de, seguro de…— ni con locuciones como a pesar de, a fin de, en caso de, hasta el punto de). Dequeísmo: uso incorrecto de «de» ante «que» («me dijeron de que…»). «A medida que» (no «a medida de que»). «Acordar» con el sentido de 'decidir' es transitivo: «acordaron que…».",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-21",
+      "tipo": "unica",
+      "tema": "Propiedades textuales",
+      "enunciado": "En el texto siguiente, se ha transgredido una propiedad textual. Indica cuál.",
+      "contexto": "Correo electrónico profesional",
+      "texto": "Soy Carla García y le escribo en nombre de mi empresa, EduLibro, porque estamos muy interesados en sus productos. Nuestra compañía, como seguramente ya sabe, se especializa en formatos tradicionales y digitales de autoedición y publicación de contenidos. En nuestra página web, cualquiera que se las dé de escritor tiene la posibilidad de editar textos propios, publicar sus cosas, gestionar un espacio de archivos para la biblioteca personal, así como de interactuar con otros usuarios y darles likes. Por otra parte, nuestros autores pueden incluir fotografías, música, etc., es decir, otros tipos de archivos además del texto, lo que hace nuestra página muy versátil y popular entre los chavales.",
+      "opciones": [
+        "Adecuación",
+        "Cohesión",
+        "Coherencia"
+      ],
+      "correcta": 0,
+      "explicacion": "Incluye expresiones coloquiales más propias del registro oral que de un texto escrito profesional: «dárselas de escritor», «cosas», «dar likes», «chavales».",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-22",
+      "tipo": "huecos",
+      "tema": "Precisión léxica: verbos comodín",
+      "enunciado": "Sustituye el verbo «tener» en la oración siguiente por un verbo de significado más preciso (en infinitivo).",
+      "texto": "El DVD **tiene** los datos de los clientes y la correspondencia del pasado mes.",
+      "huecos": [
+        {
+          "respuestas": [
+            "contener",
+            "incluir",
+            "guardar",
+            "almacenar"
+          ]
+        }
+      ],
+      "explicacion": "Opciones correctas: contener, incluir, guardar… («almacenar» se aceptó en la revisión).",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-23",
+      "tipo": "unica",
+      "tema": "Normativa: construcción",
+      "enunciado": "Decide si el uso de la expresión en negrita es correcto en la oración siguiente, y por qué.",
+      "texto": "Por lo tanto, esta acusación **se trata de** un esfuerzo de coordinación interestatal de fiscalías sin precedentes hasta ahora.",
+      "opciones": [
+        "No es correcto porque hay un problema de estructura: es incorrecto \"trata de\", debería ser \"trata sobre\".",
+        "Es correcto.",
+        "No es correcto porque contiene un error ortográfico.",
+        "No es correcto, porque hay un problema de construcción: \"se trata de\" es impersonal, sería correcto solo \"trata de\", sin \"se\".",
+        "No es correcto porque presenta un problema de construcción: \"se trata de\" es impersonal, sería correcto sin decir el sujeto \"esta acusación\"."
+      ],
+      "correcta": 4,
+      "explicacion": "«Se trata de» es una forma impersonal que no lleva sujeto («esta acusación»). Se usa «tratarse de» como sinónimo de «ser». Si se pusiera «trata de» o «trata sobre», cambiaría el significado: se explicaría el tema de la acusación, no lo que es.",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    },
+    {
+      "id": "pec1-i2-24",
+      "tipo": "unica",
+      "tema": "Normativa: infinitivo",
+      "enunciado": "Decide si el uso de la palabra en negrita es correcto en la oración siguiente, y por qué.",
+      "texto": "Por otra parte, **destacar** que esta investigación sienta un precedente que hará posible denunciar otros monopolios similares.",
+      "opciones": [
+        "Es correcto.",
+        "Es incorrecto, porque tiene un problema de significado: no es correcto usar \"destacar\" aquí, sino \"llamar la atención\" o \"resaltar\".",
+        "Es incorrecto, porque hay un problema de orden: los infinitivos que concluyen el texto deben estar al principio de la frase. Debería ser \"Destacar, por otra parte, que...\".",
+        "Es incorrecto, porque hay un problema de estructura: el infinitivo es incorrecto como verbo principal. Falta incluir un verbo del que dependa, como \"queremos / solo nos resta / hay que / no debemos olvidar...\".",
+        "Es incorrecto, porque hay un problema de forma del verbo: es una orden y hay que usar imperativo (\"destacad\"). El infinitivo es incorrecto para dar órdenes."
+      ],
+      "correcta": 3,
+      "explicacion": "Fundéu: es frecuente el «infinitivo independiente» («Por último, señalar que…»), que la Academia desaconseja. Los infinitivos deben formar parte de una perífrasis o depender de otro verbo: «Por último, cabe señalar que…», «Me gustaría destacar que…».",
+      "intento": 2,
+      "fuente_explicacion": "corrector"
+    }
+  ]
+}
