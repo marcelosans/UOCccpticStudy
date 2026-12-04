@@ -93,6 +93,14 @@
             {
               "respuestas": [
                 "pero"
+              ],
+              "opciones": [
+                "aunque",
+                "pero",
+                "por eso",
+                "por lo que",
+                "además",
+                "por ejemplo"
               ]
             }
           ]
@@ -105,6 +113,14 @@
                 "por lo que",
                 "de modo que",
                 "de manera que"
+              ],
+              "opciones": [
+                "aunque",
+                "pero",
+                "por eso",
+                "por lo que",
+                "además",
+                "por ejemplo"
               ]
             }
           ]
@@ -120,6 +136,14 @@
                 "por este motivo",
                 "por tanto",
                 "por lo tanto"
+              ],
+              "opciones": [
+                "aunque",
+                "pero",
+                "por eso",
+                "por lo que",
+                "además",
+                "por ejemplo"
               ]
             }
           ]
@@ -130,6 +154,14 @@
             {
               "respuestas": [
                 "aunque"
+              ],
+              "opciones": [
+                "aunque",
+                "pero",
+                "por eso",
+                "por lo que",
+                "además",
+                "por ejemplo"
               ]
             }
           ]
@@ -154,6 +186,14 @@
                 "ya que",
                 "puesto que",
                 "como"
+              ],
+              "opciones": [
+                "aunque",
+                "dado que",
+                "pero",
+                "ya que",
+                "además",
+                "por ejemplo"
               ]
             }
           ]
@@ -166,6 +206,14 @@
                 "aunque",
                 "si bien",
                 "a pesar de que"
+              ],
+              "opciones": [
+                "aunque",
+                "dado que",
+                "pero",
+                "ya que",
+                "además",
+                "por ejemplo"
               ]
             }
           ]
@@ -178,6 +226,14 @@
                 "ya que",
                 "dado que",
                 "puesto que"
+              ],
+              "opciones": [
+                "aunque",
+                "dado que",
+                "pero",
+                "ya que",
+                "además",
+                "por ejemplo"
               ]
             }
           ]
@@ -188,6 +244,14 @@
             {
               "respuestas": [
                 "pero"
+              ],
+              "opciones": [
+                "aunque",
+                "dado que",
+                "pero",
+                "ya que",
+                "además",
+                "por ejemplo"
               ]
             }
           ]
@@ -365,11 +429,19 @@
             {
               "respuestas": [
                 "estadounidense"
+              ],
+              "opciones": [
+                "estadounidense",
+                "Estadounidense"
               ]
             },
             {
               "respuestas": [
                 "cáncer"
+              ],
+              "opciones": [
+                "cáncer",
+                "Cáncer"
               ]
             }
           ]
@@ -380,10 +452,18 @@
             {
               "respuestas": [
                 "Microsoft"
+              ],
+              "opciones": [
+                "Microsoft",
+                "microsoft"
               ]
             },
             {
               "respuestas": [
+                "los"
+              ],
+              "opciones": [
+                "Los",
                 "los"
               ]
             }
@@ -395,16 +475,29 @@
             {
               "respuestas": [
                 "junio"
+              ],
+              "opciones": [
+                "junio",
+                "Junio"
               ]
             },
             {
               "respuestas": [
                 "LIGO"
+              ],
+              "opciones": [
+                "LIGO",
+                "Ligo",
+                "ligo"
               ]
             },
             {
               "respuestas": [
                 "este"
+              ],
+              "opciones": [
+                "este",
+                "Este"
               ]
             }
           ]
@@ -696,24 +789,40 @@
               "etiqueta": "L / l (Luis)",
               "respuestas": [
                 "L"
+              ],
+              "opciones": [
+                "L",
+                "l"
               ]
             },
             {
               "etiqueta": "G / g (García)",
               "respuestas": [
                 "G"
+              ],
+              "opciones": [
+                "G",
+                "g"
               ]
             },
             {
               "etiqueta": "CFO / cfo",
               "respuestas": [
                 "CFO"
+              ],
+              "opciones": [
+                "CFO",
+                "cfo"
               ]
             },
             {
               "etiqueta": "B / b (Banco)",
               "respuestas": [
                 "B"
+              ],
+              "opciones": [
+                "B",
+                "b"
               ]
             }
           ]
@@ -725,17 +834,29 @@
               "etiqueta": "F / f (febrero)",
               "respuestas": [
                 "f"
+              ],
+              "opciones": [
+                "F",
+                "f"
               ]
             },
             {
               "etiqueta": "C / c (Comisión)",
               "respuestas": [
                 "C"
+              ],
+              "opciones": [
+                "C",
+                "c"
               ]
             },
             {
               "etiqueta": "C / c (comercio)",
               "respuestas": [
+                "c"
+              ],
+              "opciones": [
+                "C",
                 "c"
               ]
             }
@@ -748,17 +869,29 @@
               "etiqueta": "I / i (Instagram)",
               "respuestas": [
                 "I"
+              ],
+              "opciones": [
+                "I",
+                "i"
               ]
             },
             {
               "etiqueta": "INCIBE / Incibe",
               "respuestas": [
                 "INCIBE"
+              ],
+              "opciones": [
+                "INCIBE",
+                "Incibe"
               ]
             },
             {
               "etiqueta": "E / e (español)",
               "respuestas": [
+                "e"
+              ],
+              "opciones": [
+                "E",
                 "e"
               ]
             }

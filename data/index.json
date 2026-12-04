@@ -5,7 +5,7 @@
   "esquema": {
     "unica": "opciones[] + correcta (índice 0-based)",
     "multiple": "opciones[] + correctas[] (índices 0-based)",
-    "huecos": "huecos[] (con 'plantilla' y marcadores {n}) o items[] con sus huecos; cada hueco: respuestas[] válidas, opciones[] opcional (desplegable), etiqueta opcional. Comparar sin distinguir mayúsculas salvo distingue_mayusculas=true",
+    "huecos": "huecos[] (con 'plantilla' y marcadores {n}) o items[] con sus huecos; cada hueco: respuestas[] válidas, opciones[] del desplegable (al menos una está en respuestas), etiqueta opcional. Comparar sin distinguir mayúsculas salvo distingue_mayusculas=true",
     "abierta": "respuesta_modelo (autoevaluación)",
     "texto": "**negrita** marca las palabras destacadas; \\n saltos de línea; '———\\nFragmento:' separa el fragmento a evaluar"
   },

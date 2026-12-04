@@ -50,11 +50,25 @@
           "etiqueta": "Se trata de un texto (cuyo objetivo es explicar en qué se basa y los objetivos del método Montessori)",
           "respuestas": [
             "expositivo"
+          ],
+          "opciones": [
+            "argumentativo",
+            "conversacional",
+            "descriptivo",
+            "expositivo",
+            "narrativo"
           ]
         },
         {
           "etiqueta": "Párrafo 1 – secuencia predominante",
           "respuestas": [
+            "narrativa"
+          ],
+          "opciones": [
+            "argumentativa",
+            "conversacional",
+            "descriptiva",
+            "expositiva",
             "narrativa"
           ]
         },
@@ -62,18 +76,39 @@
           "etiqueta": "Párrafo 2 – secuencia predominante",
           "respuestas": [
             "expositiva"
+          ],
+          "opciones": [
+            "argumentativa",
+            "conversacional",
+            "descriptiva",
+            "expositiva",
+            "narrativa"
           ]
         },
         {
           "etiqueta": "Párrafo 3 – secuencia predominante",
           "respuestas": [
             "argumentativa"
+          ],
+          "opciones": [
+            "argumentativa",
+            "conversacional",
+            "descriptiva",
+            "expositiva",
+            "narrativa"
           ]
         },
         {
           "etiqueta": "Párrafo 4 – secuencia predominante",
           "respuestas": [
             "argumentativa"
+          ],
+          "opciones": [
+            "argumentativa",
+            "conversacional",
+            "descriptiva",
+            "expositiva",
+            "narrativa"
           ]
         }
       ],
@@ -112,6 +147,14 @@
             "proporcionar",
             "generar",
             "lograr"
+          ],
+          "opciones": [
+            "generar",
+            "haber",
+            "hacer",
+            "lograr",
+            "obtener",
+            "poner"
           ]
         }
       ],
@@ -136,6 +179,14 @@
             "estimar",
             "prever",
             "pronosticar"
+          ],
+          "opciones": [
+            "comentar",
+            "contar",
+            "hablar",
+            "indicar",
+            "prever",
+            "señalar"
           ]
         }
       ],
@@ -154,30 +205,50 @@
           "etiqueta": "Sobre todo / Sobretodo",
           "respuestas": [
             "sobre todo"
+          ],
+          "opciones": [
+            "Sobre todo",
+            "Sobretodo"
           ]
         },
         {
           "etiqueta": "este / éste",
           "respuestas": [
             "este"
+          ],
+          "opciones": [
+            "este",
+            "éste"
           ]
         },
         {
           "etiqueta": "Este / Éste",
           "respuestas": [
             "este"
+          ],
+          "opciones": [
+            "Este",
+            "Éste"
           ]
         },
         {
           "etiqueta": "solo / sólo",
           "respuestas": [
             "solo"
+          ],
+          "opciones": [
+            "solo",
+            "sólo"
           ]
         },
         {
           "etiqueta": "sino / si no",
           "respuestas": [
             "sino"
+          ],
+          "opciones": [
+            "sino",
+            "si no"
           ]
         }
       ],
@@ -196,6 +267,13 @@
           "etiqueta": "Secuencia textual",
           "respuestas": [
             "expositiva"
+          ],
+          "opciones": [
+            "argumentativa",
+            "conversacional",
+            "descriptiva",
+            "expositiva",
+            "narrativa"
           ]
         },
         {
@@ -203,6 +281,19 @@
           "respuestas": [
             "artículo de divulgación",
             "informe técnico",
+            "propuesta de proyecto",
+            "tesis doctoral"
+          ],
+          "opciones": [
+            "artículo científico",
+            "artículo de divulgación",
+            "artículo de opinión",
+            "artículo periodístico",
+            "debate",
+            "diario personal",
+            "entrevista",
+            "informe técnico",
+            "novela",
             "propuesta de proyecto",
             "tesis doctoral"
           ]
@@ -257,6 +348,13 @@
           "etiqueta": "Secuencia textual",
           "respuestas": [
             "argumentativa"
+          ],
+          "opciones": [
+            "argumentativa",
+            "conversacional",
+            "descriptiva",
+            "expositiva",
+            "narrativa"
           ]
         },
         {
@@ -265,6 +363,19 @@
             "artículo de opinión",
             "artículo científico",
             "debate"
+          ],
+          "opciones": [
+            "artículo científico",
+            "artículo de divulgación",
+            "artículo de opinión",
+            "artículo periodístico",
+            "debate",
+            "diario personal",
+            "entrevista",
+            "informe técnico",
+            "novela",
+            "propuesta de proyecto",
+            "tesis doctoral"
           ]
         }
       ],
@@ -355,6 +466,10 @@
               "etiqueta": "Se trata de un uso",
               "respuestas": [
                 "necesario"
+              ],
+              "opciones": [
+                "necesario",
+                "superfluo"
               ]
             }
           ]
@@ -366,6 +481,10 @@
               "etiqueta": "Se trata de un uso",
               "respuestas": [
                 "superfluo"
+              ],
+              "opciones": [
+                "necesario",
+                "superfluo"
               ]
             }
           ]
@@ -376,6 +495,10 @@
             {
               "etiqueta": "Se trata de un uso",
               "respuestas": [
+                "superfluo"
+              ],
+              "opciones": [
+                "necesario",
                 "superfluo"
               ]
             }
@@ -415,11 +538,25 @@
         {
           "respuestas": [
             "cohesión"
+          ],
+          "etiqueta": "Propiedad textual transgredida",
+          "opciones": [
+            "adecuación",
+            "coherencia",
+            "cohesión",
+            "corrección"
           ]
         },
         {
           "respuestas": [
             "sinónimos"
+          ],
+          "etiqueta": "Se resolvería usando",
+          "opciones": [
+            "sinónimos",
+            "antónimos",
+            "conectores",
+            "tecnicismos"
           ]
         }
       ],
@@ -440,6 +577,13 @@
               "etiqueta": "Secuencia textual",
               "respuestas": [
                 "descriptiva"
+              ],
+              "opciones": [
+                "argumentativa",
+                "conversacional",
+                "descriptiva",
+                "expositiva",
+                "narrativa"
               ]
             },
             {
@@ -452,6 +596,19 @@
                 "informe técnico",
                 "artículo periodístico",
                 "novela"
+              ],
+              "opciones": [
+                "artículo científico",
+                "artículo de divulgación",
+                "artículo de opinión",
+                "artículo periodístico",
+                "debate",
+                "diario personal",
+                "entrevista",
+                "informe técnico",
+                "novela",
+                "propuesta de proyecto",
+                "tesis doctoral"
               ]
             }
           ]
@@ -463,6 +620,13 @@
               "etiqueta": "Secuencia textual",
               "respuestas": [
                 "narrativa"
+              ],
+              "opciones": [
+                "argumentativa",
+                "conversacional",
+                "descriptiva",
+                "expositiva",
+                "narrativa"
               ]
             },
             {
@@ -471,6 +635,19 @@
                 "entrevista",
                 "artículo periodístico",
                 "novela"
+              ],
+              "opciones": [
+                "artículo científico",
+                "artículo de divulgación",
+                "artículo de opinión",
+                "artículo periodístico",
+                "debate",
+                "diario personal",
+                "entrevista",
+                "informe técnico",
+                "novela",
+                "propuesta de proyecto",
+                "tesis doctoral"
               ]
             }
           ]
@@ -482,6 +659,13 @@
               "etiqueta": "Secuencia textual",
               "respuestas": [
                 "expositiva"
+              ],
+              "opciones": [
+                "argumentativa",
+                "conversacional",
+                "descriptiva",
+                "expositiva",
+                "narrativa"
               ]
             },
             {
@@ -492,6 +676,19 @@
                 "artículo científico",
                 "informe técnico",
                 "artículo periodístico"
+              ],
+              "opciones": [
+                "artículo científico",
+                "artículo de divulgación",
+                "artículo de opinión",
+                "artículo periodístico",
+                "debate",
+                "diario personal",
+                "entrevista",
+                "informe técnico",
+                "novela",
+                "propuesta de proyecto",
+                "tesis doctoral"
               ]
             }
           ]
@@ -503,6 +700,13 @@
               "etiqueta": "Secuencia textual",
               "respuestas": [
                 "conversacional"
+              ],
+              "opciones": [
+                "argumentativa",
+                "conversacional",
+                "descriptiva",
+                "expositiva",
+                "narrativa"
               ]
             },
             {
@@ -511,6 +715,19 @@
                 "entrevista",
                 "debate",
                 "novela"
+              ],
+              "opciones": [
+                "artículo científico",
+                "artículo de divulgación",
+                "artículo de opinión",
+                "artículo periodístico",
+                "debate",
+                "diario personal",
+                "entrevista",
+                "informe técnico",
+                "novela",
+                "propuesta de proyecto",
+                "tesis doctoral"
               ]
             }
           ]
@@ -522,6 +739,13 @@
               "etiqueta": "Secuencia textual",
               "respuestas": [
                 "argumentativa"
+              ],
+              "opciones": [
+                "argumentativa",
+                "conversacional",
+                "descriptiva",
+                "expositiva",
+                "narrativa"
               ]
             },
             {
@@ -534,6 +758,19 @@
                 "entrevista",
                 "artículo periodístico",
                 "debate"
+              ],
+              "opciones": [
+                "artículo científico",
+                "artículo de divulgación",
+                "artículo de opinión",
+                "artículo periodístico",
+                "debate",
+                "diario personal",
+                "entrevista",
+                "informe técnico",
+                "novela",
+                "propuesta de proyecto",
+                "tesis doctoral"
               ]
             }
           ]
@@ -636,6 +873,10 @@
               "etiqueta": "Se trata de un uso",
               "respuestas": [
                 "necesario"
+              ],
+              "opciones": [
+                "necesario",
+                "superfluo"
               ]
             }
           ]
@@ -647,6 +888,10 @@
               "etiqueta": "Se trata de un uso",
               "respuestas": [
                 "superfluo"
+              ],
+              "opciones": [
+                "necesario",
+                "superfluo"
               ]
             }
           ]
@@ -657,6 +902,10 @@
             {
               "etiqueta": "Se trata de un uso",
               "respuestas": [
+                "superfluo"
+              ],
+              "opciones": [
+                "necesario",
                 "superfluo"
               ]
             }
@@ -699,6 +948,14 @@
             "programar",
             "elaborar",
             "escribir"
+          ],
+          "opciones": [
+            "crear",
+            "desarrollar",
+            "diseñar",
+            "montar",
+            "poner",
+            "tener"
           ]
         }
       ],
@@ -750,6 +1007,13 @@
           "etiqueta": "Secuencia textual",
           "respuestas": [
             "conversacional"
+          ],
+          "opciones": [
+            "argumentativa",
+            "conversacional",
+            "descriptiva",
+            "expositiva",
+            "narrativa"
           ]
         },
         {
@@ -758,6 +1022,19 @@
             "entrevista",
             "debate",
             "diario personal"
+          ],
+          "opciones": [
+            "artículo científico",
+            "artículo de divulgación",
+            "artículo de opinión",
+            "artículo periodístico",
+            "debate",
+            "diario personal",
+            "entrevista",
+            "informe técnico",
+            "novela",
+            "propuesta de proyecto",
+            "tesis doctoral"
           ]
         }
       ],
@@ -777,6 +1054,10 @@
             {
               "respuestas": [
                 "suele haber"
+              ],
+              "opciones": [
+                "Suele haber",
+                "Suelen haber"
               ]
             }
           ]
@@ -787,6 +1068,10 @@
             {
               "respuestas": [
                 "hubo"
+              ],
+              "opciones": [
+                "Hubo",
+                "Hubieron"
               ]
             }
           ]
@@ -797,6 +1082,10 @@
             {
               "respuestas": [
                 "ha habido"
+              ],
+              "opciones": [
+                "ha habido",
+                "han habido"
               ]
             }
           ]
@@ -821,6 +1110,14 @@
             "crear",
             "implantar",
             "desarrollar"
+          ],
+          "opciones": [
+            "colocar",
+            "establecer",
+            "hacer",
+            "implantar",
+            "meter",
+            "ofrecer"
           ]
         }
       ],
@@ -841,6 +1138,13 @@
               "etiqueta": "Secuencia textual",
               "respuestas": [
                 "narrativa"
+              ],
+              "opciones": [
+                "argumentativa",
+                "conversacional",
+                "descriptiva",
+                "expositiva",
+                "narrativa"
               ]
             },
             {
@@ -850,6 +1154,19 @@
                 "novela",
                 "artículo periodístico",
                 "entrevista"
+              ],
+              "opciones": [
+                "artículo científico",
+                "artículo de divulgación",
+                "artículo de opinión",
+                "artículo periodístico",
+                "debate",
+                "diario personal",
+                "entrevista",
+                "informe técnico",
+                "novela",
+                "propuesta de proyecto",
+                "tesis doctoral"
               ]
             }
           ]
@@ -861,6 +1178,13 @@
               "etiqueta": "Secuencia textual",
               "respuestas": [
                 "descriptiva"
+              ],
+              "opciones": [
+                "argumentativa",
+                "conversacional",
+                "descriptiva",
+                "expositiva",
+                "narrativa"
               ]
             },
             {
@@ -869,6 +1193,19 @@
                 "artículo periodístico",
                 "novela",
                 "diario personal"
+              ],
+              "opciones": [
+                "artículo científico",
+                "artículo de divulgación",
+                "artículo de opinión",
+                "artículo periodístico",
+                "debate",
+                "diario personal",
+                "entrevista",
+                "informe técnico",
+                "novela",
+                "propuesta de proyecto",
+                "tesis doctoral"
               ]
             }
           ]
@@ -880,6 +1217,13 @@
               "etiqueta": "Secuencia textual",
               "respuestas": [
                 "conversacional"
+              ],
+              "opciones": [
+                "argumentativa",
+                "conversacional",
+                "descriptiva",
+                "expositiva",
+                "narrativa"
               ]
             },
             {
@@ -887,6 +1231,19 @@
               "respuestas": [
                 "entrevista",
                 "debate"
+              ],
+              "opciones": [
+                "artículo científico",
+                "artículo de divulgación",
+                "artículo de opinión",
+                "artículo periodístico",
+                "debate",
+                "diario personal",
+                "entrevista",
+                "informe técnico",
+                "novela",
+                "propuesta de proyecto",
+                "tesis doctoral"
               ]
             }
           ]
@@ -898,6 +1255,13 @@
               "etiqueta": "Secuencia textual",
               "respuestas": [
                 "expositiva"
+              ],
+              "opciones": [
+                "argumentativa",
+                "conversacional",
+                "descriptiva",
+                "expositiva",
+                "narrativa"
               ]
             },
             {
@@ -908,6 +1272,19 @@
                 "tesis doctoral",
                 "propuesta de proyecto",
                 "artículo periodístico"
+              ],
+              "opciones": [
+                "artículo científico",
+                "artículo de divulgación",
+                "artículo de opinión",
+                "artículo periodístico",
+                "debate",
+                "diario personal",
+                "entrevista",
+                "informe técnico",
+                "novela",
+                "propuesta de proyecto",
+                "tesis doctoral"
               ]
             }
           ]
@@ -919,12 +1296,32 @@
               "etiqueta": "Secuencia textual",
               "respuestas": [
                 "argumentativa"
+              ],
+              "opciones": [
+                "argumentativa",
+                "conversacional",
+                "descriptiva",
+                "expositiva",
+                "narrativa"
               ]
             },
             {
               "etiqueta": "Género textual",
               "respuestas": [
                 "artículo periodístico"
+              ],
+              "opciones": [
+                "artículo científico",
+                "artículo de divulgación",
+                "artículo de opinión",
+                "artículo periodístico",
+                "debate",
+                "diario personal",
+                "entrevista",
+                "informe técnico",
+                "novela",
+                "propuesta de proyecto",
+                "tesis doctoral"
               ]
             }
           ]
@@ -945,11 +1342,25 @@
           "etiqueta": "Se trata de un texto (cuyo objetivo es explicar las características y aplicaciones de un nuevo proyecto)",
           "respuestas": [
             "expositivo"
+          ],
+          "opciones": [
+            "argumentativo",
+            "conversacional",
+            "descriptivo",
+            "expositivo",
+            "narrativo"
           ]
         },
         {
           "etiqueta": "Párrafo 1 – secuencia predominante",
           "respuestas": [
+            "narrativa"
+          ],
+          "opciones": [
+            "argumentativa",
+            "conversacional",
+            "descriptiva",
+            "expositiva",
             "narrativa"
           ]
         },
@@ -957,18 +1368,39 @@
           "etiqueta": "Párrafo 2 – secuencia predominante",
           "respuestas": [
             "descriptiva"
+          ],
+          "opciones": [
+            "argumentativa",
+            "conversacional",
+            "descriptiva",
+            "expositiva",
+            "narrativa"
           ]
         },
         {
           "etiqueta": "Párrafo 3 – secuencia predominante",
           "respuestas": [
             "argumentativa"
+          ],
+          "opciones": [
+            "argumentativa",
+            "conversacional",
+            "descriptiva",
+            "expositiva",
+            "narrativa"
           ]
         },
         {
           "etiqueta": "Párrafo 4 – secuencia predominante",
           "respuestas": [
             "argumentativa"
+          ],
+          "opciones": [
+            "argumentativa",
+            "conversacional",
+            "descriptiva",
+            "expositiva",
+            "narrativa"
           ]
         }
       ],
@@ -988,6 +1420,10 @@
             {
               "respuestas": [
                 "que"
+              ],
+              "opciones": [
+                "que",
+                "de que"
               ]
             }
           ]
@@ -997,6 +1433,10 @@
           "huecos": [
             {
               "respuestas": [
+                "de que"
+              ],
+              "opciones": [
+                "que",
                 "de que"
               ]
             }
@@ -1008,6 +1448,10 @@
             {
               "respuestas": [
                 "que"
+              ],
+              "opciones": [
+                "que",
+                "de que"
               ]
             }
           ]
@@ -1018,6 +1462,10 @@
             {
               "respuestas": [
                 "de que"
+              ],
+              "opciones": [
+                "que",
+                "de que"
               ]
             }
           ]
@@ -1027,6 +1475,10 @@
           "huecos": [
             {
               "respuestas": [
+                "de que"
+              ],
+              "opciones": [
+                "que",
                 "de que"
               ]
             }
@@ -1067,6 +1519,14 @@
             "incluir",
             "guardar",
             "almacenar"
+          ],
+          "opciones": [
+            "almacenar",
+            "contener",
+            "hacer",
+            "incluir",
+            "llevar",
+            "poseer"
           ]
         }
       ],
