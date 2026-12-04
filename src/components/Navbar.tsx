@@ -47,7 +47,7 @@ export default function Navbar() {
   const close = () => setOpen(false)
 
   return (
-    <header className="sticky top-0 z-50 bg-white">
+    <header className=" top-0 z-50 bg-white">
       <nav className="page-container flex items-center justify-between py-5 lg:py-[40px]">
         <Logo />
 
