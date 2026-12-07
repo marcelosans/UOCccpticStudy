@@ -34,6 +34,23 @@ export function getPreguntas(pecId: string) {
   return DATOS[pecId]?.preguntas ?? []
 }
 
+export interface TemaResumen {
+  /* Nombre completo, p. ej. "Normativa: gerundio" */
+  tema: string
+  numPreguntas: number
+}
+
+/* Temas de una PEC con cuántas preguntas tiene cada uno, ordenados alfabéticamente */
+export function getTemas(pecId: string): TemaResumen[] {
+  const cuenta = new Map<string, number>()
+  for (const pregunta of getPreguntas(pecId)) {
+    cuenta.set(pregunta.tema, (cuenta.get(pregunta.tema) ?? 0) + 1)
+  }
+  return [...cuenta]
+    .map(([tema, numPreguntas]) => ({ tema, numPreguntas }))
+    .sort((a, b) => a.tema.localeCompare(b.tema, 'es'))
+}
+
 /* "PEC1 - Dime cómo escribes…" → "Dime cómo escribes…" */
 export function subtitulo(pec: PecResumen): string {
   return pec.titulo.split(' - ').slice(1).join(' - ')

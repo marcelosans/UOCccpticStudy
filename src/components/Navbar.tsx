@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { label: 'PEC1', to: '/pec/1' },
   { label: 'PEC2', to: '/pec/2' },
   { label: 'PEC3', to: '/pec/3' },
+  { label: 'Temas', to: '/temas' },
 ]
 
 function Logo() {
